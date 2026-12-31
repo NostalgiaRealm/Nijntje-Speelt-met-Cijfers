@@ -4,16 +4,17 @@ var RIGHT = "for(var j=0;j<Q.Fb.length;j++)if(Q.True[j])var o=Q.Op[j].toUpperCas
 var WRONG = "Q.QA[1].OnMouseDown({x:3,y:3})";
 var SHUFFLE = "var s=7;Math.random=function(){s=(s*73+41)%1009;return s/1009};miffyPuzzle_Init()";
 var SOLVE = "for(var i=1;i<=Q.Xres*Q.Yres;i++){var o=Q.QA[1].LA[i];o.moveTo(Q.TarX+o.puz_xdest*Q.layW,Q.TarY+o.puz_ydest*Q.layH);Q.targeta[o.puz_xdest][o.puz_ydest]=o.index}miffyPuzzle_Evaluate()";
+// Pages that go on by themselves within seconds have wait 0: photographed as soon as they are there.
 var TOUR = [], s, l, n;
 function step(name, page, wait, act) { TOUR[TOUR.length] = [name, page, wait, act || ""]; }
 step("menu", "regular/p003040.html", 5);
 step("counting", "regular/p003050.html", 7);
 for (s = 1; s <= 4; s++) step("counting-film-" + s, "regular/p003052" + "abcd".charAt(s - 1) + ".htm", 1);
-for (s = 1; s <= 4; s++) for (l = 1; l <= 3; l++) { step("question-" + s + l + "-start", "generated/p003050" + s + l + "i.htm", 1); step("question-" + s + l, "generated/p003050" + s + l + ".htm", 3); }
+for (s = 1; s <= 4; s++) for (l = 1; l <= 3; l++) { step("question-" + s + l + "-start", "generated/p003050" + s + l + "i.htm", 0); step("question-" + s + l, "generated/p003050" + s + l + ".htm", 3); }
 step("answer-wrong", "generated/p00305011.htm", 2, WRONG);
 step("answer-right", "generated/p00305011.htm", 2, RIGHT);
 for (s = 1; s <= 4; s++) { step("level-up-" + s, "generated/p003050" + s + "1_up.htm", 2); step("level-down-" + s, "generated/p003050" + s + "2_dwn.htm", 2); step("all-right-" + s, "generated/p003050" + s + "_finalgood.htm", 2); }
-step("three-times-wrong", "generated/p003050_finalwrong.htm", 2);
+step("three-times-wrong", "generated/p003050_finalwrong.htm", 0);
 step("colouring", "generated/p003070.htm", 7);
 for (n = 1; n <= 4; n++) step("colouring-" + n, "generated/p003070" + n + ".htm", 3);
 step("colouring-1-red", "generated/p0030701.htm", 2, "miffy_color_Calculate(336,50)");

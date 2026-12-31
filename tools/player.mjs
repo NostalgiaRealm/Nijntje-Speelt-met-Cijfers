@@ -45,7 +45,7 @@ export const open = (p, path) => p.page.evaluate((u) => { for (const w of window
 export async function toMenu(p, edition = 'nl') {
   await p.press(`#chooser button[data-edition=${edition}]`);
   await p.until(() => window.cdGame.pages.includes('p003010.html') && !document.getElementById('loading').offsetParent, null, 60000, 'the opening film'); await p.sleep(600);
-  await p.until(() => window.cdGame.pages.at(-1) === 'p003040.html' || (window.cdGame.skip(), false), null, 20000, 'the main menu');
+  await p.until(() => window.cdGame.pages.slice(-2).includes('p003040.html') || (window.cdGame.skip(), false), null, 20000, 'the main menu');
   await p.sleep(3200); // The menu takes presses when its opening movement has ended (28 frames at 12 a second).
 }
 /** Presses a point of the 800 x 600 picture. */

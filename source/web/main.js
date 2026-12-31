@@ -128,6 +128,9 @@ function layout() {
   // On a phone held upright the picture stands above the middle, so the buttons and the thumb have room below it.
   if (ch > cw && top > 120) top *= 0.7;
   screen.style.transform = $('chooser').style.transform = `translate(${left}px, ${top}px) scale(${scale})`;
+  // Chrome shows a hairline between two pictures that touch when it scales with a transform; `zoom` puts them on whole pixels.
+  // shortcut: Safari keeps that hairline at some sizes, because it places the frames wrongly with `zoom`; try again when it follows the standard.
+  if (/Chrome\//.test(navigator.userAgent)) { screen.style.zoom = scale; screen.style.transform = `translate(${left / scale}px, ${top / scale}px)`; }
   const need = matchMedia('(pointer: coarse)').matches ? 56 : 46, below = ch - top - H * scale;
   bar.dataset.mode = left >= need ? 'side' : below >= need ? 'bottom' : 'float';
   if (!vcursor.hidden) showPointer(); placeSkip();
@@ -244,7 +247,8 @@ function skip() {
   if (!free()) return false;
   for (const w of windows()) {
     if (w.cdPage.speech.skip()) return true;
-    const to = skipTo(w.cdPage.page); if (to) { w.location.href = new URL(to, w.location.href).href; return true; }
+    const to = skipTo(w.cdPage.page); if (to) { if (w.cdPage.left) return true; w.cdPage.left = true; // Again would only start loading the next page anew.
+      w.location.href = new URL(to, w.location.href).href; return true; }
   }
   return false;
 }

@@ -6,9 +6,9 @@
 window.onerror = function () { return true; };
 var at = -1, busy = 0;
 function mark(on) { window.frames["due"].document.bgColor = on ? "#0000FF" : "#000000"; }
-function next() { at++; if (at >= TOUR.length) return; window.frames["main"].location.href = "../" + TOUR[at][1]; setTimeout("loaded()", 1500); }
-function loaded() { var ok = 0; try { ok = window.frames["main"].document.readyState == "complete"; } catch (e) {} if (!ok) { setTimeout("loaded()", 500); return; } setTimeout("act()", 1500); }
-function act() { try { if (TOUR[at][3]) window.frames["main"].execScript(TOUR[at][3], "JavaScript"); } catch (e) { window.status = e.description; } setTimeout("mark(1)", TOUR[at][2] * 1000); setTimeout("mark(0)", TOUR[at][2] * 1000 + 1500); setTimeout("next()", TOUR[at][2] * 1000 + 5500); }
+function next() { at++; if (at >= TOUR.length) return; window.frames["main"].location.href = "../" + TOUR[at][1]; setTimeout("loaded()", TOUR[at][2] ? 1500 : 700); }
+function loaded() { var ok = 0; try { ok = window.frames["main"].document.readyState == "complete"; } catch (e) {} if (!ok) { setTimeout("loaded()", 500); return; } setTimeout("act()", TOUR[at][2] ? 1500 : 1); }
+function act() { try { if (TOUR[at][3]) window.frames["main"].execScript(TOUR[at][3], "JavaScript"); } catch (e) { window.status = e.description; } setTimeout("mark(1)", TOUR[at][2] * 1000); setTimeout("mark(0)", TOUR[at][2] * 1000 + 700); setTimeout("next()", TOUR[at][2] * 1000 + 5500); }
 </script></head>
 <frameset rows="597,3" frameborder="NO" border="0" framespacing="0" onload="if(!busy){busy=1;setTimeout('next()',6000)}">
   <frameset cols="115,685" rows="*" frameborder="NO" border="0" framespacing="0">

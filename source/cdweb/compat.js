@@ -31,7 +31,7 @@
   HTMLAllCollection.prototype.tags = tags.bind(document);
   for (const side of ['Left', 'Top', 'Width', 'Height']) {
     const key = side.toLowerCase();
-    def(CSSStyleDeclaration.prototype, 'pixel' + side, function () { return parseFloat(this.getPropertyValue(key)) || 0; }, function (v) { this.setProperty(key, (parseFloat(v) || 0) + 'px'); });
+    def(CSSStyleDeclaration.prototype, 'pixel' + side, function () { return Math.trunc(parseFloat(this.getPropertyValue(key)) || 0); }, function (v) { this.setProperty(key, Math.trunc(parseFloat(v) || 0) + 'px'); }); // Whole pixels: a half was cut off, not rounded.
     // A number without a unit meant pixels.
     const own = Object.getPrototypeOf(document.createElement('i').style);
     for (const proto of new Set([CSSStyleDeclaration.prototype, own])) def(proto, key, function () { return this.getPropertyValue(key); }, function (v) { this.setProperty(key, v !== '' && isFinite(v) ? v + 'px' : v); });
