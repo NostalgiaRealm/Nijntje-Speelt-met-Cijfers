@@ -44,6 +44,7 @@ export function createPointer(root) {
       const before = over; over = now;
       if (now) { both(now, 'over', { relatedTarget: before?.win === now.win ? before.el : null }); both(now, 'enter'); }
     }
+    over = now; // The same element, at the new place.
     // The Flash player keeps following a press that slides off it, as with a real mouse.
     const to = held?.el.isConnected && held.el.getRootNode() !== held.el.ownerDocument ? place(held.el) : now;
     if (to) both(to, 'move');

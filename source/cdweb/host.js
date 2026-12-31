@@ -10,14 +10,19 @@ export function createHost({ frame, flash, cookies, packs, folder, film, pixelRa
     if (sound) return sound;
     sound = new Native({ latencyHint: 'interactive' });
     gain = sound.createGain(); gain.gain.value = level; gain.connect(sound.destination);
-    for (const [key, value] of Object.entries({ destination: gain, close: () => Promise.resolve(), suspend: () => Promise.resolve() })) Object.defineProperty(sound, key, { value });
     return sound;
+  }
+  /** What a page gets for its own `new AudioContext()`: a channel of the one output, which it can stop without the others. */
+  function channel() {
+    const real = output(), own = real.createGain(); own.connect(gain);
+    const mine = { destination: own, async suspend() { own.disconnect(); }, async resume() { own.connect(gain); }, async close() { own.disconnect(); } };
+    return new Proxy(real, { get(_, key) { if (key in mine) return mine[key]; const v = real[key]; return typeof v === 'function' ? v.bind(real) : v; }, set(_, key, v) { real[key] = v; return true; } });
   }
   const live = (win) => { try { return !win.closed && !!win.document.defaultView; } catch { return false; } };
   return {
     // For the pages (compat.js):
     cookies, flashModule, flashPath: flash.path, flashConfig,
-    AudioContext: function AudioContext() { return output(); },
+    channel,
     pixelRatio, root: () => frame.contentWindow, paused: () => paused,
     whenResumed(win, run) { if (!waiting.has(win)) waiting.set(win, []); waiting.get(win).push(run); },
     movie(path) {
@@ -36,7 +41,7 @@ export function createHost({ frame, flash, cookies, packs, folder, film, pixelRa
     /** Measures what plays, for checks. */
     tap() { output(); const a = sound.createAnalyser(); gain.connect(a); return a; },
     wake() { if (!paused && output().state !== 'running') sound.resume(); },
-    pause() { if (paused) return; paused = true; if (sound) Native.prototype.suspend.call(sound); for (const v of videos) v.pause(); },
+    pause() { if (paused) return; paused = true; if (sound) sound.suspend(); for (const v of videos) v.pause(); },
     resume() {
       if (!paused) return; paused = false; if (sound) sound.resume();
       for (const v of videos) if (v.isConnected && !v.ended) v.play().catch(() => {});

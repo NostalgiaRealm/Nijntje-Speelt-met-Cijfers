@@ -52,7 +52,9 @@
   window.requestAnimationFrame = (f) => frame(due(f));
 
   // One sound output and one compiled player for all pages.
-  window.AudioContext = window.webkitAudioContext = host.AudioContext;
+  const channels = [];
+  window.AudioContext = window.webkitAudioContext = function AudioContext() { const own = host.channel(); channels.push(own); return own; };
+  addEventListener('pagehide', () => channels.forEach((c) => c.close()));
   WebAssembly.instantiateStreaming = async (_, imports) => { const module = await host.flashModule; return { module, instance: await WebAssembly.instantiate(module, imports) }; };
   const fetchFile = window.fetch.bind(window);
   window.fetch = (what, options) => (/\.wasm$/.test(String(what?.url || what)) ? Promise.resolve(new Response(new Uint8Array(8), { headers: { 'Content-Type': 'application/wasm' } })) : fetchFile(what, options));

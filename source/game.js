@@ -19,6 +19,5 @@ export const onlyWatch = (page) => /^p003010\.html$|^p00310111\.html$|^p003060\d
 // Pages on the disc that nothing in the game leads to (docs/hidden-content.md).
 export const HIDDEN = [
   { page: 'html/regular/p00310111.html', whole: true, nl: 'Ander slotscherm met muziek', en: 'Other closing screen with music' },
-  { page: 'html/regular/p003052b.htm', nl: 'Andere versie van het telfilmpje', en: 'Other version of the counting film' },
   { page: 'html/generated/intraquesttest.html', nl: 'Testpagina van de makers', en: "The makers' test page" },
 ];

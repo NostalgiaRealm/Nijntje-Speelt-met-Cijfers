@@ -39,9 +39,22 @@ export function nextMove(wrong) {
   }
   return null;
 }
+/** Opens one of the disc's pages where the game shows its activities. */
+export const open = (p, path) => p.page.evaluate((u) => { for (const w of window.cdGame.windows()) if (w.name === 'main') w.location.href = window.cdGame.host.root().location.href.replace(/html\/.*/, 'html/' + u); }, path);
+/** Chooses a language and skips to the main menu. */
+export async function toMenu(p, edition = 'nl') {
+  await p.press(`#chooser button[data-edition=${edition}]`);
+  await p.until(() => window.cdGame.pages.includes('p003010.html') && !document.getElementById('loading').offsetParent, null, 60000, 'the opening film'); await p.sleep(600);
+  await p.until(() => window.cdGame.pages.at(-1) === 'p003040.html' || (window.cdGame.skip(), false), null, 20000, 'the main menu');
+  await p.sleep(3200); // The menu takes presses when its opening movement has ended (28 frames at 12 a second).
+}
+/** Presses a point of the 800 x 600 picture. */
+export async function pick(p, x, y) { const r = await p.page.evaluate(() => { const b = document.getElementById('screen').getBoundingClientRect(); return [b.left, b.top, b.width / 800]; }); await p.press([r[0] + x * r[2], r[1] + y * r[2]]); }
+export const page = (p) => p.page.evaluate(() => window.cdGame.pages.at(-1));
+export const reach = (p, name, ms = 15000) => p.until((n) => window.cdGame.pages.at(-1) === n, name, ms, name);
 /** Plays until `done(state)`; `wrong(n)` says which answers to get wrong. Returns the pages seen. */
-export async function play(page, { done, wrong = () => false, listen = false, seconds = 60, onMove }) {
-  const seen = [], end = Date.now() + seconds * 1000; let moves = 0;
+export async function play(p, { done, wrong = () => false, listen = false, seconds = 60, onMove }) {
+  const page = p.page, seen = [], end = Date.now() + seconds * 1000; let moves = 0;
   while (Date.now() < end) {
     const s = await page.evaluate(() => ({ page: window.cdGame.pages.at(-1), line: window.cdGame.skippable() }));
     if (s.page !== seen.at(-1)) seen.push(s.page);
@@ -50,7 +63,7 @@ export async function play(page, { done, wrong = () => false, listen = false, se
     const move = await page.evaluate(nextMove, wrong(moves));
     if (!move) { await page.waitForTimeout(150); continue; }
     const [l, t, z] = await page.evaluate(() => { const r = document.getElementById('screen').getBoundingClientRect(); return [r.left, r.top, r.width / 800]; }), to = ([x, y]) => [l + x * z, t + y * z];
-    for (const path of move) { await page.mouse.move(...to(path[0])); await page.mouse.down(); for (const p of path.slice(1)) await page.mouse.move(...to(p), { steps: 6 }); await page.mouse.up(); await page.waitForTimeout(80); }
+    for (const path of move) if (path.length === 1) await p.press(to(path[0])); else { await page.mouse.move(...to(path[0])); await page.mouse.down(); for (const p of path.slice(1)) await page.mouse.move(...to(p), { steps: 6 }); await page.mouse.up(); await page.waitForTimeout(80); }
     moves++; await onMove?.(moves, s.page); await page.waitForTimeout(150);
   }
   return { seen, moves, ok: false };
