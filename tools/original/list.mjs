@@ -9,7 +9,8 @@ const extra = (n) => {
   if (/^film-.$/.test(n)) return { ignore: [...frame, box([267, 185, 320, 240], "the film itself: its colours come out differently on the emulated PC than the disc's frames decode; the port follows the decoded frames (docs/validation.md)")] };
   if (/^parents/.test(n)) return { ignore: frame, difference: "text in the visitor's own Arial-like font with modern smoothing, with lines 15 instead of 16 pixels high, so words can break elsewhere and what stands under a text sits a little higher; pictures, margins and columns were laid side by side and match" };
   if (/^colouring$|^puzzles-/.test(n)) return { ignore: frame, difference: 'the edges of small pictures inside the Flash film are smoothed a little differently by Ruffle; position, shapes and colours are the same' };
-  if (n === 'level-down-4') return { ignore: frame, difference: 'the picture is one step of the animation later than the original; the rain and the bicycle never stand still' };
+  if (/^level-/.test(n)) return { ignore: frame, difference: 'the picture is a step of the animation away from the original; the rain, the bicycle and the ice cream never stand still' };
+  if (/^counting-film-/.test(n)) return { ignore: frame, difference: 'every drawing of this film trembles; the edges are smoothed a little differently by Ruffle. Position, shapes and colours are the same' };
   return { ignore: frame };
 };
 const screens = ['nl', 'en'].flatMap((e) => tour.map(([n, page, wait, act]) => {

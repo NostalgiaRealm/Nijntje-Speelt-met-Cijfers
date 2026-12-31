@@ -23,7 +23,8 @@ export function nextMove(wrong) {
     if (Q.QTRUE || w.miffy_nextquestion) return null;
     if (Q.Fba) { // Colouring: another colour each time.
       if (Q.FlFb || Q.teller >= Q.Quest.length) return null;
-      const r = Q.QA[1].textdiv.elm.getBoundingClientRect(); return [[at(r.left + ((Q.teller * 2 % 5) + 0.5) * r.width / 5, r.top + r.height / 2)]];
+      if (!Q.QA[1].textdiv?.elm) return null; // Still being built.
+    const r = Q.QA[1].textdiv.elm.getBoundingClientRect(); return [[at(r.left + ((Q.teller * 2 % 5) + 0.5) * r.width / 5, r.top + r.height / 2)]];
     }
     if (!Q.pattern_array) return null;
     const rows = Q.pattern_array.slice(1).filter(Boolean);
@@ -32,6 +33,7 @@ export function nextMove(wrong) {
       const from = mid(p), x = Q.bord + (c[0] + 0.5) * Q.imgW / Q.res_hor - p.puz_w, y = (c[1] + 0.5) * Q.imgH / Q.res_vert - p.puz_h;
       return [[from, [from[0] + Math.round(x - p.getX()), from[1] + Math.round(y - p.getY())]]];
     }
+    if (!Q.QA[1].textdiv?.elm) return null; // Still being built.
     const r = Q.QA[1].textdiv.elm.getBoundingClientRect(), press = (c) => [at(r.left + (c[0] + 0.5) * Q.img_width / Q.res_hor, r.top + (c[1] + 0.5) * Q.img_height / Q.res_vert)];
     if (Q.goedgebied) return Q.goedgebied.map((g) => press(spot(rows, (a) => a.toLowerCase() === g.toLowerCase())));
     const c = spot(rows, (a) => { const j = Q.Op.map((o) => o.toLowerCase().includes(a.toLowerCase())).lastIndexOf(true); return j >= 0 && !!Q.True[j] !== wrong; });

@@ -46,6 +46,7 @@ function createWindow(paths) {
   });
   mainWindow = window;
   window.once('ready-to-show', () => window.show());
+  window.on('close', () => window.webContents.session.flushStorageData()); // Under Wine a quick exit lost the last settings.
   window.on('closed', () => { if (mainWindow === window) mainWindow = null; });
   window.on('page-title-updated', (event) => event.preventDefault());
   window.webContents.setWindowOpenHandler(({ url }) => (url === GAME_ORIGIN + '/THIRD-PARTY-NOTICES.txt' ? { action: 'allow', overrideBrowserWindowOptions: { autoHideMenuBar: true, webPreferences: { ...RENDERER_PREFERENCES } } } : { action: 'deny' }));
