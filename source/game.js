@@ -16,6 +16,12 @@ const NEXT = {
 export const skipTo = (page) => NEXT[page] || null;
 // Where nothing else can be pressed, a press anywhere skips too.
 export const onlyWatch = (page) => /^p003010\.html$|^p00310111\.html$|^p003060\da\.htm$/.test(page);
+// Places where Internet Explorer divided tables or lines in another way: measured in the running original (docs/screens.json).
+export const LAYOUT = {
+  'parents_01.htm': 'td[height="5"] { height: 24px } td[height="49"] { height: 62px }', // Spread over all rows, not only the last.
+  'parents_06b.htm': 'td[width="156"] { width: 100% } td[width="50"] { min-width: 50px }',
+  ...Object.fromEntries([1, 2, 3, 4].map((n) => [`p003060${n}b.htm`, 'a img { position: relative; top: 7px }'])), // Its empty lines were a little taller.
+};
 // Pages on the disc that nothing in the game leads to (docs/hidden-content.md).
 export const HIDDEN = [
   { page: 'html/regular/p00310111.html', whole: true, nl: 'Ander slotscherm met muziek', en: 'Other closing screen with music' },

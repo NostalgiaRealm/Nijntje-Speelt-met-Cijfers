@@ -97,6 +97,18 @@
       return true;
     },
   };
+  addEventListener('DOMContentLoaded', () => {
+    // The page's own margins win from those of the frame it stands in; browsers now do it the other way round.
+    const body = document.body, margin = (...names) => names.map((n) => body.getAttribute(n)).find((v) => v !== null);
+    for (const [side, ...names] of [['Left', 'leftmargin', 'marginwidth'], ['Top', 'topmargin', 'marginheight'], ['Right', 'rightmargin', 'leftmargin'], ['Bottom', 'bottommargin', 'topmargin']]) {
+      const v = margin(...names); if (v !== undefined && body.tagName === 'BODY') body.style['margin' + side] = parseInt(v, 10) + 'px';
+    }
+    // Room above and below a film, which Ruffle's element does not take over.
+    const css = new CSSStyleSheet(), rooms = new Set([...document.querySelectorAll('[vspace]:is(object, embed, ruffle-object, ruffle-embed)')].map((e) => parseInt(e.getAttribute('vspace'), 10) || 0));
+    for (const v of rooms) css.insertRule(`:is(ruffle-object, ruffle-embed)[vspace="${v}"] { margin-block: ${v}px }`);
+    const extra = host.layout[page]; if (extra) css.insertRule(`@media all { ${extra} }`);
+    if (css.cssRules.length) document.adoptedStyleSheets = [...document.adoptedStyleSheets, css];
+  });
   addEventListener('load', () => {
     for (const o of document.querySelectorAll('object[classid*="22d6f312" i]')) film(o);
     const end = window.end_flash, say = window.SwFlash, item = typeof say === 'function';

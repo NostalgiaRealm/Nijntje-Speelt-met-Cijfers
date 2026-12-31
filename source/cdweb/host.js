@@ -1,6 +1,6 @@
 // The game page's side of the original disc: stored values, sound, pause, films and what the pages ask of the browser.
 // General: the names of the game, its first page and its texts are passed in. See docs/reuse.md.
-export function createHost({ frame, flash, cookies, packs, folder, film, pixelRatio, flashConfig = {}, on }) {
+export function createHost({ frame, flash, cookies, packs, folder, film, pixelRatio, flashConfig = {}, layout = {}, on }) {
   const waiting = new Map(), videos = new Set(), movies = new Map(), Native = window.AudioContext || window.webkitAudioContext;
   let paused = false, sound = null, gain = null, level = 1;
   const flashModule = flash.wasm().then((bytes) => WebAssembly.compile(bytes));
@@ -23,7 +23,7 @@ export function createHost({ frame, flash, cookies, packs, folder, film, pixelRa
     // For the pages (compat.js):
     cookies, flashModule, flashPath: flash.path, flashConfig,
     channel,
-    pixelRatio, root: () => frame.contentWindow, paused: () => paused,
+    pixelRatio, layout, root: () => frame.contentWindow, paused: () => paused,
     whenResumed(win, run) { if (!waiting.has(win)) waiting.set(win, []); waiting.get(win).push(run); },
     movie(path) {
       const name = folder(path); if (movies.has(name)) return movies.get(name);

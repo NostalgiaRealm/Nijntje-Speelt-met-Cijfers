@@ -3,7 +3,7 @@
 import { createCookies, createHost } from '../cdweb/host.js';
 import { createPacks, serveFrames } from '../cdweb/packs.js';
 import { createPointer } from '../cdweb/pointer.js';
-import { EDITIONS, FIRST, HIDDEN, MENU, SIZE, onlyWatch, skipTo } from '../game.js';
+import { EDITIONS, FIRST, HIDDEN, LAYOUT, MENU, SIZE, onlyWatch, skipTo } from '../game.js';
 import { HttpError, bytesOf, fetchOk, jsonOf, onServerBusy } from './fetch-gate.js';
 import { TEXTS } from './texts.js';
 import { createTouchCursor } from './touch-cursor.js';
@@ -63,7 +63,7 @@ const spokenLines = [], pages = [], errors = [];
 const folder = (path) => { const at = new URL(path, location.href).href; return at.startsWith(root) ? decodeURIComponent(at.slice(root.length)) : null; };
 function makeHost() {
   return createHost({
-    frame: screen, packs, folder, film, cookies: createCookies(localStorage, `${KEY}:values:${edition}`),
+    frame: screen, packs, folder, film, layout: LAYOUT, cookies: createCookies(localStorage, `${KEY}:values:${edition}`),
     flash: { path: `${root}_/flash/`, wasm: () => packs.read('_/flash/ruffle.wasm') },
     pixelRatio: () => (ui.res === 'auto' ? (window.devicePixelRatio || 1) * scale : Number(ui.res)),
     on: {
