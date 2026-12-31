@@ -95,7 +95,7 @@ async function start(choice) {
     host = null; const early = new (window.AudioContext || window.webkitAudioContext)(); early.resume(); setTimeout(() => early.close(), 1000);
     await started;
     host = window.cdHost = makeHost(); applyVolume(); host.wake();
-    const need = ['player', 'base', `${edition}-start`]; let have = 0;
+    const need = ['player', 'base', `${edition}-start`].filter((n) => list.packs.some((p) => p.name === n)); let have = 0;
     await Promise.all([...need.map((n) => packs.load(n)), host.flashModule].map((p) => p.then(() => { $('loading-bar').value = ++have / (need.length + 1); })));
     screen.hidden = false; screen.src = `${root}${edition}/${FIRST}`; layout(); screen.focus();
     if (ui.touchCursor && byTouch()) useTouch();

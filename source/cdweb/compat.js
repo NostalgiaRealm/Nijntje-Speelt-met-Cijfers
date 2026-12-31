@@ -58,6 +58,12 @@
   WebAssembly.instantiateStreaming = async (_, imports) => { const module = await host.flashModule; return { module, instance: await WebAssembly.instantiate(module, imports) }; };
   const fetchFile = window.fetch.bind(window);
   window.fetch = (what, options) => (/\.wasm$/.test(String(what?.url || what)) ? Promise.resolve(new Response(new Uint8Array(8), { headers: { 'Content-Type': 'application/wasm' } })) : fetchFile(what, options));
+  // Without a graphics card Ruffle covers every film with its own notice about hardware acceleration. The game plays fine there.
+  const attach = Element.prototype.attachShadow;
+  Element.prototype.attachShadow = function (options) {
+    const root = attach.call(this, options), hide = new CSSStyleSheet(); hide.replaceSync('#hardware-acceleration-modal { display: none !important }');
+    root.adoptedStyleSheets = [...root.adoptedStyleSheets, hide]; return root;
+  };
   window.RufflePlayer = { config: { publicPath: host.flashPath, polyfills: true, autoplay: 'on', unmuteOverlay: 'hidden', splashScreen: false, allowScriptAccess: true, contextMenu: 'off', showSwfDownload: false, openUrlMode: 'allow', upgradeToHttps: false, warnOnUnsupportedContent: false, logLevel: 'error', letterbox: 'off', bfcacheBehavior: 'reload', ...host.flashConfig } };
   // The player captures the pointer; a press made by a finger or a controller has none to capture.
   for (const name of ['setPointerCapture', 'releasePointerCapture']) { const real = Element.prototype[name]; Element.prototype[name] = function (id) { try { real.call(this, id); } catch { /* not a real pointer */ } }; }

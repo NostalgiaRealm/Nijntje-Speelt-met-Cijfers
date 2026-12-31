@@ -1,0 +1,19 @@
+<html><head><title>tour</title>
+<script src="tour.js"></script>
+<script>
+// Shows each step in the game's own frames. The bottom three lines, a frame of its own because Flash covers everything
+// in its frame, turn blue when a picture is due and black before it is taken. The first two pages reset the game's cookies, as at every start.
+window.onerror = function () { return true; };
+var at = -1, busy = 0;
+function mark(on) { window.frames["due"].document.bgColor = on ? "#0000FF" : "#000000"; }
+function next() { at++; if (at >= TOUR.length) return; window.frames["main"].location.href = "../" + TOUR[at][1]; setTimeout("loaded()", 1500); }
+function loaded() { var ok = 0; try { ok = window.frames["main"].document.readyState == "complete"; } catch (e) {} if (!ok) { setTimeout("loaded()", 500); return; } setTimeout("act()", 1500); }
+function act() { try { if (TOUR[at][3]) window.frames["main"].execScript(TOUR[at][3], "JavaScript"); } catch (e) { window.status = e.description; } setTimeout("mark(1)", TOUR[at][2] * 1000); setTimeout("mark(0)", TOUR[at][2] * 1000 + 1500); setTimeout("next()", TOUR[at][2] * 1000 + 5500); }
+</script></head>
+<frameset rows="597,3" frameborder="NO" border="0" framespacing="0" onload="if(!busy){busy=1;setTimeout('next()',6000)}">
+  <frameset cols="115,685" rows="*" frameborder="NO" border="0" framespacing="0">
+  <frame src="P_navigation.htm" name="navigatie" frameborder="NO" noresize scrolling="NO" marginwidth="0" marginheight="0">
+  <frame src="p003020.html" scrolling="NO" frameborder="NO" marginwidth="0" marginheight="0" noresize name="main">
+  </frameset>
+  <frame src="mark.htm" name="due" frameborder="NO" noresize scrolling="NO">
+</frameset></html>

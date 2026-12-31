@@ -8,13 +8,19 @@
   "main": "electron/main.mjs",
   "scripts": {
     "build": "node tools/build.mjs",
-    "test": "node --test tools/*.test.mjs"
+    "serve": "node tools/kit/serve.mjs",
+    "desktop": "electron .",
+    "desktop:linux": "electron-builder --linux --x64 --publish never",
+    "desktop:win": "electron-builder --win --x64 --publish never",
+    "desktop:mac": "node tools/kit/dist-mac.mjs",
+    "check:screens": "node tools/screens.mjs check docs/screens.json --out work/screens"
   },
   "author": "NostalgiaRealm",
   "homepage": "https://games.nostalgiarealm.com/nijntjecijfers/",
   "devDependencies": {
     "electron": "44.9.2",
     "electron-builder": "26.15.3",
-    "esbuild": "0.28.2"
+    "esbuild": "0.28.2",
+    "playwright": "1.58.2"
   }
 }
