@@ -32,6 +32,8 @@ Learned here, and already in the layer:
   the new one makes Chrome 159 close the tab; the older Chromium of Playwright does not show it. Try a new pointer layer in real Chrome.
 - Every page starts its own Ruffle. With WebGL that took 5 to 14 seconds per page on the Android emulator, with canvas a third of a second,
   at the same speed afterwards.
+- WebKit on Linux plays no mp4 from a blob address, and trying it crashed the tab now and then when the film's page was left. `film` in
+  `source/cdweb/host.js` gives that browser the file's own address first: no crash in 160 page changes. Safari on a Mac or iPhone was not tried.
 - The browser asks for the service worker itself and only once. `serveFrames` waits and registers again when a busy server refuses it.
 - Two frames that open together finish in any order. Ask `cdGame.page`, not the last entry of `cdGame.pages`.
 

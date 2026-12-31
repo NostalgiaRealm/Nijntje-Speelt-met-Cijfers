@@ -54,7 +54,7 @@ started.catch(() => {});
 const films = new Map();
 async function film(name) {
   const key = name.replace(/^(\w+)\/.*\/(\w+)\.\w+$/, '$1/$2'), kind = document.createElement('video').canPlayType('video/mp4; codecs="avc1.64000D, mp4a.40.2"') ? 'mp4' : 'webm';
-  if (!films.has(key)) { const [url, size] = list.films[`${key}.${kind}`]; films.set(key, get(new URL(url, site).href, bytesOf(size)).then((b) => URL.createObjectURL(new Blob([b], { type: `video/${kind}` })))); }
+  if (!films.has(key)) { const [url, size] = list.films[`${key}.${kind}`], address = new URL(url, site).href; films.set(key, get(address, bytesOf(size)).then((b) => ({ address, own: URL.createObjectURL(new Blob([b], { type: `video/${kind}` })) }))); }
   return films.get(key);
 }
 
