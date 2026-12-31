@@ -64,7 +64,8 @@
     const root = attach.call(this, options), hide = new CSSStyleSheet(); hide.replaceSync('#hardware-acceleration-modal { display: none !important }');
     root.adoptedStyleSheets = [...root.adoptedStyleSheets, hide]; return root;
   };
-  window.RufflePlayer = { config: { publicPath: host.flashPath, polyfills: true, autoplay: 'on', unmuteOverlay: 'hidden', splashScreen: false, allowScriptAccess: true, contextMenu: 'off', showSwfDownload: false, openUrlMode: 'allow', upgradeToHttps: false, warnOnUnsupportedContent: false, logLevel: 'error', letterbox: 'off', bfcacheBehavior: 'reload', ...host.flashConfig } };
+  // Canvas: every page starts its own player, and on a phone WebGL took 5 to 14 seconds each time. Canvas takes a third of a second.
+  window.RufflePlayer = { config: { publicPath: host.flashPath, polyfills: true, autoplay: 'on', unmuteOverlay: 'hidden', splashScreen: false, preferredRenderer: 'canvas', allowScriptAccess: true, contextMenu: 'off', showSwfDownload: false, openUrlMode: 'allow', upgradeToHttps: false, warnOnUnsupportedContent: false, logLevel: 'error', letterbox: 'off', bfcacheBehavior: 'reload', ...host.flashConfig } };
   // The player captures the pointer; a press made by a finger or a controller has none to capture.
   for (const name of ['setPointerCapture', 'releasePointerCapture']) { const real = Element.prototype[name]; Element.prototype[name] = function (id) { try { real.call(this, id); } catch { /* not a real pointer */ } }; }
 

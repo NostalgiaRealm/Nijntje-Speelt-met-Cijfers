@@ -52,6 +52,8 @@ export async function toMenu(p, edition = 'nl') {
 }
 /** Presses a point of the 800 x 600 picture. */
 export async function pick(p, x, y) { const r = await p.page.evaluate(() => { const b = document.getElementById('screen').getBoundingClientRect(); return [b.left, b.top, b.width / 800]; }); await p.press([r[0] + x * r[2], r[1] + y * r[2]]); }
+/** Presses a point that opens a page; again while that page does not come, because menus take no presses during their opening movement. */
+export async function go(p, x, y, name) { for (let i = 0; ; i++) { await pick(p, x, y); try { return await reach(p, name, 5000); } catch (e) { if (i > 3) throw e; } } }
 export const page = (p) => p.page.evaluate(() => window.cdGame.page);
 export const reach = (p, name, ms = 15000) => p.until((n) => window.cdGame.page === n, name, ms, name);
 /** Plays until `done(state)`; `wrong(n)` says which answers to get wrong. Returns the pages seen. */

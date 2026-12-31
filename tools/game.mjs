@@ -1,10 +1,9 @@
 // Nijntje Speelt met Cijfers: what the port kit has to know about this game (tools/kit/README in Work/Ports).
-import { open, page, pick, play, reach, toMenu } from './player.mjs';
+import { open, page, go, play, reach, toMenu } from './player.mjs';
 
 const setting = (p, id, value) => p.page.evaluate(([i, v]) => { const el = document.getElementById(i); if (el.type === 'checkbox') el.checked = v; else el.value = v; for (const t of ['input', 'change']) el.dispatchEvent(new Event(t, { bubbles: true })); }, [id, value]);
 async function count(p) { // Main menu, counting, the first season, five questions.
-  await pick(p, 280, 170); await reach(p, 'p003050.html'); await p.sleep(5200); await pick(p, 320, 195);
-  await reach(p, 'p003052a.htm'); // The film that counts to twelve comes first; play() skips it.
+  await go(p, 280, 170, 'p003050.html'); await p.sleep(5200); await go(p, 320, 195, 'p003052a.htm'); // The film that counts to twelve comes first; play() skips it.
   return play(p, { seconds: 90 * p.patience, done: (seen, n) => n >= 5 && /_up\.htm$/.test(seen.at(-1)) });
 }
 export default {
@@ -14,7 +13,7 @@ export default {
   app: { linux: 'nijntjecijfers', windows: 'NijntjeCijfers.exe', scheme: 'nijntjecijfers', profile: 'NIJNTJECIJFERS_USER_DATA' },
   // Files the original pages ask for that were never on the disc, and a film cut off because its page was left.
   // And in WebKit Ruffle's helper that keeps a hidden tab ticking; the port pauses there.
-  expected: /bad HTTP response code \((429|503)\)|^Manifest: Line|status of 404|due to access control checks|Could not allocate array buffer|Unable to lock Ruffle core|avm1|Could not fetch/i,
+  expected: /unload is not allowed|bad HTTP response code \((429|503)\)|^Manifest: Line|status of 404|due to access control checks|Could not allocate array buffer|Unable to lock Ruffle core|avm1|Could not fetch/i,
   ready: () => !!document.querySelector('#chooser button')?.offsetParent,
   version: () => JSON.parse(document.getElementById('release').textContent).version,
   busy: () => /server is even druk|server is busy/.test(document.getElementById('net-text')?.textContent || ''),

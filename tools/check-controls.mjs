@@ -17,6 +17,9 @@ const jobs = {
     await button(2); await reach(p, 'p003040.html'); await p.sleep(3200); check('X skips the opening film', true);
     await stick(620, 160); await p.shot('pad-menu'); check('the cursor becomes a hand above a picture', await b.page.evaluate(() => document.getElementById('vcursor').dataset.look) === 'hand');
     await button(0); check('stick and A open the films', await reach(p, 'p003060.htm', 5000).then(() => 1, () => 0));
+    // Chrome 159 closes the tab when an element of the page before it takes part in an event (this Chromium does not).
+    await b.page.evaluate(() => { for (const w of cdGame.windows()) w.addEventListener('pointerover', (e) => { if (e.relatedTarget && e.relatedTarget.ownerDocument !== w.document) window.__old = true; }, true); }); await p.sleep(3500);
+    await stick(400, 300); await stick(620, 160); check('no element of the page before it is used', !await b.page.evaluate(() => window.__old));
     await button(1); check('B goes back to the main menu', await reach(p, 'p003040.html', 5000).then(() => 1, () => 0));
     await button(9); check('Start pauses', await b.page.evaluate(() => !document.getElementById('paused').hidden)); await button(9); check('Start goes on', await b.page.evaluate(() => document.getElementById('paused').hidden));
     await button(8); check('Select opens the settings', await b.page.evaluate(() => !document.getElementById('settings').hidden)); await button(13); await button(14); const v = await b.page.evaluate(() => cdGame.ui.volume); check('the volume slider follows the D-pad', v === 95, v); await button(1);

@@ -4,9 +4,10 @@ const root = new URL('../../', import.meta.url), tour = Function(`${readFileSync
 const box = (b, why) => ({ box: b, why });
 const frame = [box([0, 0, 24, 24], "the PC's mouse pointer, parked in the corner"), box([0, 590, 800, 10], "the edge of the emulated screen and the tour's own mark")];
 const walk = [box([115, 495, 685, 95], 'Miffy walks along the bottom and bounces her ball on a clock of her own'), box([700, 90, 80, 90], 'the ice cream drips on a clock of its own')];
-const extra = (n) => {
+const extra = (n, e) => {
   if (/^question-..$|^answer-/.test(n)) return { ignore: [...frame, ...walk, ...(n === 'answer-right' ? [box([245, 322, 28, 28], 'the green dot where the answer was pressed stands 1 or 2 pixels lower in the port')] : [])] };
   if (/^film-.$/.test(n)) return { ignore: [...frame, box([267, 185, 320, 240], "the film itself: its colours come out differently on the emulated PC than the disc's frames decode; the port follows the decoded frames (docs/validation.md)")] };
+  if (n === 'parents-03' && e === 'en') return { ignore: frame, difference: "as the other parents' pages; the arrow also points at another level: a level is stored when the voice after a right answer ends (4.4 to 4.9 seconds, both languages), and the walk past the screens left that page at about that moment" };
   if (/^parents/.test(n)) return { ignore: frame, difference: "text in the visitor's own Arial-like font with modern smoothing, with lines 15 instead of 16 pixels high, so words can break elsewhere and what stands under a text sits a little higher; pictures, margins and columns were laid side by side and match" };
   if (/^colouring$|^puzzles-/.test(n)) return { ignore: frame, difference: 'the edges of small pictures inside the Flash film are smoothed a little differently by Ruffle; position, shapes and colours are the same' };
   if (/^level-/.test(n)) return { ignore: frame, difference: 'the picture is a step of the animation away from the original; the rain, the bicycle and the ice cream never stand still' };
@@ -15,7 +16,7 @@ const extra = (n) => {
 };
 const screens = ['nl', 'en'].flatMap((e) => tour.map(([n, page, wait, act]) => {
   const id = e === 'nl' ? n : `en-${n}`;
-  return { id, source: `html/${page}`, how: `the tour opens this page${act ? ', presses or fills in there,' : ''} and takes the picture ${wait ? `after ${wait} s or more` : 'at once'}; moving pages: the port's picture of the same moment`, reference: `screens/original/${id}.png`, port: `screens/port/${id}.png`, ...extra(n) };
+  return { id, source: `html/${page}`, how: `the tour opens this page${act ? ', presses or fills in there,' : ''} and takes the picture ${wait ? `after ${wait} s or more` : 'at once'}; moving pages: the port's picture of the same moment`, reference: `screens/original/${id}.png`, port: `screens/port/${id}.png`, ...extra(n, e) };
 })).filter((s) => existsSync(new URL(`docs/${s.reference}`, root)));
 const none = (why) => ({ none: why });
 writeFileSync(new URL('docs/screens.json', root), JSON.stringify({

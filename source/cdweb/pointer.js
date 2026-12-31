@@ -38,6 +38,9 @@ export function createPointer(root) {
   const same = (a, b) => a?.el === b?.el;
   function move(nx, ny) {
     x = nx; y = ny;
+    // A frame keeps its window when it opens another page. An element of the page before it must not reach the new one: Chrome 159 crashes on that.
+    if (over && over.win.document !== over.el.ownerDocument) over = null;
+    if (held && held.win.document !== held.el.ownerDocument) held = null;
     const now = under();
     if (!same(now, over)) {
       if (over?.el.isConnected) { const old = place(over.el); both(old, 'out', { relatedTarget: now?.win === over.win ? now.el : null }); both(old, 'leave'); }
