@@ -53,7 +53,8 @@ A first visit takes 12 requests to the language screen and 24 in all with one ac
 Chromium, `tools/kit/check-limit.mjs --rounds count`). Each further activity is one download, each film one more.
 
 On `429` or `503` all downloads wait together, for the `Retry-After` time or a growing pause, and the page says that the server is busy.
-After the last try there is a button to go on. A download that ends early is asked for again.
+The browser asks for `worker.js` by itself; when that is refused, the page waits for the server and registers it again. After the last
+try there is a button to go on. A download that ends early is asked for again.
 
 ## Updates
 

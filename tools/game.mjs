@@ -14,7 +14,7 @@ export default {
   app: { linux: 'nijntjecijfers', windows: 'NijntjeCijfers.exe', scheme: 'nijntjecijfers', profile: 'NIJNTJECIJFERS_USER_DATA' },
   // Files the original pages ask for that were never on the disc, and a film cut off because its page was left.
   // And in WebKit Ruffle's helper that keeps a hidden tab ticking; the port pauses there.
-  expected: /status of 404|due to access control checks|Could not allocate array buffer|Unable to lock Ruffle core|avm1|Could not fetch/i,
+  expected: /bad HTTP response code \((429|503)\)|^Manifest: Line|status of 404|due to access control checks|Could not allocate array buffer|Unable to lock Ruffle core|avm1|Could not fetch/i,
   ready: () => !!document.querySelector('#chooser button')?.offsetParent,
   version: () => JSON.parse(document.getElementById('release').textContent).version,
   busy: () => /server is even druk|server is busy/.test(document.getElementById('net-text')?.textContent || ''),
