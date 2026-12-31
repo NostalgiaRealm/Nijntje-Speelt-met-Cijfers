@@ -41,8 +41,11 @@ export function nextMove(wrong) {
   }
   return null;
 }
-/** Opens one of the disc's pages where the game shows its activities. */
-export const open = (p, path) => p.page.evaluate((u) => { for (const w of window.cdGame.windows()) if (w.name === 'main') w.location.href = window.cdGame.host.root().location.href.replace(/html\/.*/, 'html/' + u); }, path);
+/** Opens one of the disc's pages where the game shows its activities. Waits for the page before it: its `onunload` needs all its scripts. */
+export const open = async (p, path) => {
+  await p.until(() => [...window.cdGame.windows()].every((w) => w.document.readyState === 'complete'), null, 8000).catch(() => {});
+  return p.page.evaluate((u) => { for (const w of window.cdGame.windows()) if (w.name === 'main') w.location.href = window.cdGame.host.root().location.href.replace(/html\/.*/, 'html/' + u); }, path);
+};
 /** Chooses a language and skips to the main menu. */
 export async function toMenu(p, edition = 'nl') {
   await p.press(`#chooser button[data-edition=${edition}]`);

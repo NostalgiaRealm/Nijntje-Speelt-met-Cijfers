@@ -5,7 +5,7 @@ import { app, BrowserWindow, Menu, dialog, protocol, session } from 'electron';
 import { createWriteStream, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { assertGameRuntime, createGameProtocolHandler } from './game-protocol.mjs';
-import { APP_NAME, GAME_ORIGIN, GAME_SCHEME, RENDERER_PREFERENCES, gamePaths, isGameNavigation, launchURL, userDataPath } from './runtime.mjs';
+import { APP_NAME, GAME_ORIGIN, GAME_SCHEME, RENDERER_PREFERENCES, gamePaths, isGameNavigation, launchURL, storageIsFree, userDataPath } from './runtime.mjs';
 
 // Must be registered synchronously, before app.ready.
 protocol.registerSchemesAsPrivileged([{ scheme: GAME_SCHEME, privileges: { standard: true, secure: true, supportFetchAPI: true, stream: true, corsEnabled: true, allowServiceWorkers: true } }]);
@@ -46,7 +46,10 @@ function createWindow(paths) {
   });
   mainWindow = window;
   window.once('ready-to-show', () => window.show());
-  window.on('close', () => window.webContents.session.flushStorageData()); // Under Wine a quick exit lost the last settings.
+  window.on('close', () => {
+    window.webContents.session.flushStorageData();
+    if (wine) app.releaseSingleInstanceLock(); // A new start waits in storageIsFree; see will-quit.
+  });
   window.on('closed', () => { if (mainWindow === window) mainWindow = null; });
   window.on('page-title-updated', (event) => event.preventDefault());
   window.webContents.setWindowOpenHandler(({ url }) => (url === GAME_ORIGIN + '/THIRD-PARTY-NOTICES.txt' ? { action: 'allow', overrideBrowserWindowOptions: { autoHideMenuBar: true, webPreferences: { ...RENDERER_PREFERENCES } } } : { action: 'deny' }));
@@ -65,6 +68,7 @@ function createWindow(paths) {
 }
 
 if (!app.requestSingleInstanceLock()) {
+  if (wine) process.kill(process.pid, 'SIGKILL');
   app.quit();
 } else {
   app.on('second-instance', () => {
@@ -74,7 +78,9 @@ if (!app.requestSingleInstanceLock()) {
       mainWindow.focus();
     } else if (runtimePaths) createWindow(runtimePaths);
   });
+  const free = process.platform === 'win32' ? storageIsFree(app.getPath('userData')) : true;
   app.whenReady().then(async () => {
+    if (!await free) console.error('The settings are still in use by another program.');
     const paths = gamePaths({ packaged: app.isPackaged, appPath: app.getAppPath(), resourcesPath: process.resourcesPath });
     await assertGameRuntime(paths);
     protocol.handle(GAME_SCHEME, await createGameProtocolHandler(paths));
@@ -96,4 +102,11 @@ if (!app.requestSingleInstanceLock()) {
     app.quit();
   });
   app.on('window-all-closed', () => { if (process.platform !== 'darwin') app.quit(); });
+  // Under Wine Chromium's own way out can hang for good. The program then keeps the settings for itself, and the next start
+  // goes on without them. So write everything, and end from outside.
+  if (wine) app.on('will-quit', (event) => {
+    event.preventDefault();
+    session.defaultSession.flushStorageData();
+    setTimeout(() => process.kill(process.pid, 'SIGKILL'), 700);
+  });
 }

@@ -28,6 +28,8 @@ No rewritten game logic. A fault is traced in the original page or script first.
 | `source/web/` | the page around it; `texts.js` has every added text (nl, en) |
 | `tools/kit/`, `tools/game.mjs` | port kit from Work/Ports and this game's part for it |
 | `tools/player.mjs` | plays the activities by itself, from the answers in the game's own data |
+| `tools/original/` | the walk past every screen, the same in the original and the port; `list.mjs` writes `docs/screens.json` |
+| `electron/`, `deploy/` | desktop app; `package.sh` makes every release file, `stage-server.sh` and `setup-all.sh` publish the website |
 | `docs/` | screens, tested scope, hosting, hidden content, reuse |
 
 ## Commands
@@ -35,6 +37,7 @@ No rewritten game logic. A fault is traced in the original page or script first.
 | Task | Command |
 |---|---|
 | Build | `npm ci`, `npm run build` → `dist/web` |
+| Release files | `deploy/package.sh` → `release/<version>/` (rebuilds `dist/web`: not while a check uses it) |
 | Checks | see [docs/validation.md](docs/validation.md); start everything through `references/quiet-audio/quiet-audio` |
 
 ## Rules that are easy to miss
@@ -43,6 +46,8 @@ No rewritten game logic. A fault is traced in the original page or script first.
 - No sound or window on the desktop: `references/quiet-audio/quiet-audio` and a hidden display.
 - A relative address set from code counts from the page whose code started it. Call into an original page through its own
   timer or event, never straight from the page around it.
+- Places where Internet Explorer laid a page out differently stand in `LAYOUT` in `source/game.js`.
+- A frame keeps its window when it opens another page: compare documents (docs/reuse.md). Try input changes in real Chrome too.
 - Links on the disc are written in any case. Every packed name is lower case.
 - Keep confirmed, inferred and unresolved findings apart. Never claim full parity.
 - Commit messages end with the attribution line the running assistant prescribes.
