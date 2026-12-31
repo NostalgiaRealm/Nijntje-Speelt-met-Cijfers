@@ -1,0 +1,32 @@
+
+/* ==== FUN_00403c7d @ 00403c7d ==== 
+ * signature: undefined __register FUN_00403c7d(void)
+ * body: 00403c7d-00403c7f
+ */
+
+/* WARNING (jumptable): Unable to track spacebase fully for stack */
+/* WARNING: Unable to track spacebase fully for stack */
+
+void FUN_00403c7d(void)
+
+{
+  int *piVar1;
+  int *piVar2;
+  code *UNRECOVERED_JUMPTABLE;
+  undefined4 *in_FS_OFFSET;
+  undefined4 *in_stack_00000030;
+  
+  piVar2 = FUN_00406348();
+  piVar1 = (int *)*piVar2;
+  *piVar2 = *piVar1;
+  FUN_00403478((int *)piVar1[2]);
+  *in_FS_OFFSET = *in_stack_00000030;
+  in_stack_00000030[2] = 0x403cad;
+  FUN_004038dc();
+                    /* WARNING: Could not recover jumptable at 0x00403cad. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*UNRECOVERED_JUMPTABLE)();
+  return;
+}
+
+

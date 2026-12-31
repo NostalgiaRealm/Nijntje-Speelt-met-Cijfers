@@ -1,0 +1,13 @@
+
+/* ==== FUN_0043bd22 @ 0043bd22 ==== 
+ * signature: undefined4 __register FUN_0043bd22(undefined4 param_1)
+ * body: 0043bd22-0043bd23
+ */
+
+undefined4 FUN_0043bd22(undefined4 param_1)
+
+{
+  return param_1;
+}
+
+

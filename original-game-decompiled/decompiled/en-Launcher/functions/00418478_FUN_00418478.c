@@ -1,0 +1,32 @@
+
+/* ==== FUN_00418478 @ 00418478 ==== 
+ * signature: byte __register FUN_00418478(void)
+ * body: 00418478-004184cc
+ */
+
+byte FUN_00418478(void)
+
+{
+  int *piVar1;
+  byte bVar2;
+  undefined4 uVar3;
+  int iVar4;
+  int in_stack_00000004;
+  
+  piVar1 = *(int **)(*(int *)(in_stack_00000004 + -4) + 0x20);
+  if (piVar1 == (int *)0x0) {
+    iVar4 = (**(code **)(**(int **)(in_stack_00000004 + -8) + 0x14))();
+    bVar2 = 0 < iVar4;
+  }
+  else {
+    bVar2 = 1;
+    uVar3 = FUN_00403604(piVar1,(int)&PTR_FUN_00415958);
+    if ((char)uVar3 != '\0') {
+      bVar2 = FUN_00418530(*(int **)(in_stack_00000004 + -8),piVar1);
+      bVar2 = bVar2 ^ 1;
+    }
+  }
+  return bVar2;
+}
+
+

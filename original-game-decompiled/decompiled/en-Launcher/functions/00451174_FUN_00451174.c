@@ -1,0 +1,40 @@
+
+/* ==== FUN_00451174 @ 00451174 ==== 
+ * signature: undefined __register FUN_00451174(int * param_1, UINT * param_2)
+ * body: 00451174-004511d5
+ */
+
+void FUN_00451174(int *param_1,UINT *param_2)
+
+{
+  HWND pHVar1;
+  UINT UVar2;
+  HWND hWnd;
+  UINT UVar3;
+  UINT UVar4;
+  
+  if (param_1[0x95] == 0) {
+    FUN_0043af84((UINT)param_1,param_2);
+  }
+  else {
+    if (*param_2 != 5) {
+      UVar2 = param_2[2];
+      UVar4 = param_2[1];
+      UVar3 = *param_2;
+      pHVar1 = (HWND)param_1[0x95];
+      hWnd = (HWND)FUN_0043d40c(param_1);
+      UVar2 = DefFrameProcA(hWnd,pHVar1,UVar3,UVar4,UVar2);
+      param_2[3] = UVar2;
+      return;
+    }
+    UVar2 = param_2[2];
+    UVar4 = param_2[1];
+    UVar3 = *param_2;
+    pHVar1 = (HWND)FUN_0043d40c(param_1);
+    UVar2 = DefWindowProcA(pHVar1,UVar3,UVar4,UVar2);
+    param_2[3] = UVar2;
+  }
+  return;
+}
+
+

@@ -1,0 +1,19 @@
+
+/* ==== FUN_00401232 @ 00401232 ==== 
+ * signature: undefined __register FUN_00401232(void)
+ * body: 00401232-00401233
+ */
+
+void FUN_00401232(void)
+
+{
+  UINT in_stack_00000004;
+  
+                    /* WARNING: Could not recover jumptable at 0x00401234. Too many branches */
+                    /* WARNING: Subroutine does not return */
+                    /* WARNING: Treating indirect jump as call */
+  ExitProcess(in_stack_00000004);
+  return;
+}
+
+

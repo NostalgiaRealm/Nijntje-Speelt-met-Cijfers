@@ -1,0 +1,22 @@
+
+/* ==== FUN_00428880 @ 00428880 ==== 
+ * signature: undefined __register FUN_00428880(void)
+ * body: 00428880-004288df
+ */
+
+void FUN_00428880(void)
+
+{
+  DAT_00484920 = GetModuleHandleA("USER32.DLL");
+  DAT_004848fc = FUN_0042828c;
+  DAT_00484900 = FUN_004283a4;
+  DAT_00484904 = FUN_00428314;
+  DAT_00484908 = FUN_0042843c;
+  DAT_0048490c = FUN_004284d4;
+  DAT_00484910 = FUN_004285a8;
+  DAT_00484914 = FUN_0042867c;
+  DAT_00484918 = FUN_00428750;
+  return;
+}
+
+

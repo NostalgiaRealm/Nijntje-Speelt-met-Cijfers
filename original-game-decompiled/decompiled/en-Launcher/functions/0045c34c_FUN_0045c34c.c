@@ -1,0 +1,38 @@
+
+/* ==== FUN_0045c34c @ 0045c34c ==== 
+ * signature: undefined __register FUN_0045c34c(int param_1)
+ * body: 0045c34c-0045c3bf
+ */
+
+void FUN_0045c34c(int param_1)
+
+{
+  undefined4 *puVar1;
+  int iVar2;
+  int iVar3;
+  
+  puVar1 = (undefined4 *)(*(code *)**(undefined4 **)(param_1 + 4))(param_1,1,0x40);
+  *(undefined4 **)(param_1 + 0x1bc) = puVar1;
+  *puVar1 = FUN_0045b698;
+  iVar2 = 0;
+  puVar1 = puVar1 + 0xb;
+  do {
+    iVar2 = iVar2 + 1;
+    *puVar1 = 0;
+    puVar1 = puVar1 + 1;
+  } while (iVar2 < 4);
+  puVar1 = (undefined4 *)
+           (*(code *)**(undefined4 **)(param_1 + 4))(param_1,1,*(int *)(param_1 + 0x24) << 8);
+  *(undefined4 **)(param_1 + 0xa0) = puVar1;
+  for (iVar2 = 0; iVar2 < *(int *)(param_1 + 0x24); iVar2 = iVar2 + 1) {
+    iVar3 = 0;
+    do {
+      *puVar1 = 0xffffffff;
+      puVar1 = puVar1 + 1;
+      iVar3 = iVar3 + 1;
+    } while (iVar3 < 0x40);
+  }
+  return;
+}
+
+

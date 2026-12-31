@@ -1,0 +1,21 @@
+
+/* ==== FUN_004597b4 @ 004597b4 ==== 
+ * signature: undefined4 __register FUN_004597b4(int * param_1)
+ * body: 004597b4-004597e7
+ */
+
+undefined4 FUN_004597b4(int *param_1)
+
+{
+  int iVar1;
+  
+  if ((param_1[5] < 200) || (0xd2 < param_1[5])) {
+    iVar1 = *param_1;
+    *(undefined4 *)(iVar1 + 0x14) = 0x14;
+    *(int *)(iVar1 + 0x18) = param_1[5];
+    (**(code **)*param_1)();
+  }
+  return *(undefined4 *)(param_1[0x6d] + 0x14);
+}
+
+

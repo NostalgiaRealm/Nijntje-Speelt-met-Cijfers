@@ -266,7 +266,7 @@ $('resume').addEventListener('click', togglePause); $('b-pause').addEventListene
 function toggleClean() { const clean = app.classList.toggle('clean'); if (clean) { closePanels(); if (userPaused) togglePause(); } }
 const panelOpen = () => !$('settings').hidden;
 function closePanels() { if (!panelOpen()) return; $('settings').hidden = true; refresh(); if (running) screen.focus({ preventScroll: true }); }
-function toggleSettings() { if (panelOpen()) { closePanels(); return; } $('settings').hidden = false; $('extras').hidden = $('s-language').hidden = !running; refresh(); $('s-res').focus({ preventScroll: true }); }
+function toggleSettings() { if (panelOpen()) { closePanels(); return; } for (const b of $('extras-list').children) b.textContent = b.dataset[document.documentElement.lang]; $('settings').hidden = false; $('extras').hidden = $('s-language').hidden = !running; refresh(); $('s-res').focus({ preventScroll: true }); }
 const applyVolume = () => { host?.volume(ui.mute ? 0 : ui.volume / 100); $('b-mute').textContent = ui.mute ? '🔇' : '🔊'; $('b-mute').setAttribute('aria-pressed', String(ui.mute)); };
 function sync() {
   $('s-res').value = ui.res; $('s-vol').value = ui.volume; $('o-vol').textContent = `${ui.volume}%`; $('s-touch').checked = ui.touchCursor; $('s-skip').checked = ui.skipButton;
@@ -282,13 +282,11 @@ $('b-full').addEventListener('click', () => {
   const el = document.documentElement;
   if (document.fullscreenElement || document.webkitFullscreenElement) (document.exitFullscreen || document.webkitExitFullscreen).call(document); else (el.requestFullscreen || el.webkitRequestFullscreen)?.call(el, { navigationUI: 'hide' })?.catch?.(() => {});
 });
-for (const [page, names] of HIDDEN) {
-  const b = document.createElement('button'); b.dataset.page = page; b.textContent = names.nl;
-  b.addEventListener('click', () => { for (const w of windows()) if (w.name === MENU[0]) { w.location.href = `${root}${edition}/${page}`; closePanels(); return; } });
+for (const extra of HIDDEN) {
+  const b = document.createElement('button'); b.dataset.nl = extra.nl; b.dataset.en = extra.en;
+  b.addEventListener('click', () => { const w = extra.whole ? screen.contentWindow : [...windows()].find((x) => x.name === MENU[0]); closePanels(); if (w) w.location.href = `${root}${edition}/${extra.page}`; });
   $('extras-list').append(b);
 }
-const names = () => { for (const [page, name] of HIDDEN) $('extras-list').querySelector(`[data-page="${page}"]`).textContent = name[document.documentElement.lang]; };
-$('b-settings').addEventListener('click', names);
 
 let frames = 0, since = performance.now();
 function tick(t) { requestAnimationFrame(tick); pollPad(t); frames++; if (t - since >= 1000) { if (ui.fps) $('fps').textContent = `${Math.round((frames * 1000) / (t - since))} fps`; frames = 0; since = t; } }

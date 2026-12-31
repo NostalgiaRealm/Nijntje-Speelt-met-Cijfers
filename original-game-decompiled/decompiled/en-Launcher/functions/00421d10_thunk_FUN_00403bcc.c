@@ -1,0 +1,17 @@
+
+/* ==== thunk_FUN_00403bcc @ 00421d10 ==== 
+ * signature: undefined4 __register thunk_FUN_00403bcc(void)
+ * body: 00421d10-00421d14
+ * thunk to: FUN_00403bcc
+ */
+
+undefined4 thunk_FUN_00403bcc(void)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = FUN_00403bcc();
+  return uVar1;
+}
+
+

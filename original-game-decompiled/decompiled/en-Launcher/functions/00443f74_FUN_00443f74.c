@@ -1,0 +1,25 @@
+
+/* ==== FUN_00443f74 @ 00443f74 ==== 
+ * signature: undefined __register FUN_00443f74(int * param_1, undefined4 param_2, undefined4 param_3, undefined1 param_4, byte param_5, byte param_6, undefined4 param_7, undefined4 param_8)
+ * body: 00443f74-00443fbf
+ */
+
+void FUN_00443f74(int *param_1,undefined4 param_2,undefined4 param_3,undefined1 param_4,byte param_5
+                 ,byte param_6,undefined4 param_7,undefined4 param_8)
+
+{
+  bool bVar1;
+  
+  bVar1 = FUN_0044391c((int)param_1);
+  if (bVar1) {
+    (**(code **)(*param_1 + 0x30))
+              (param_1,param_7,param_2,
+               CONCAT31((int3)((*(uint *)(&DAT_00482c0c + (uint)param_6 * 4) |
+                               *(uint *)(&DAT_00482c1c + (uint)param_5 * 4)) >> 8),param_4),
+               *(uint *)(&DAT_00482c0c + (uint)param_6 * 4) |
+               *(uint *)(&DAT_00482c1c + (uint)param_5 * 4),param_8,param_3);
+  }
+  return;
+}
+
+
