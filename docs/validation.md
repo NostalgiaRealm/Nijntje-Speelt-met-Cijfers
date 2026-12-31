@@ -10,13 +10,13 @@ changed setting, everything closed and opened again.
 |---|---|---|
 | Browsers | `node tools/kit/check-browsers.mjs` | passed in Playwright Chromium, Firefox and WebKit |
 | Phone screens | the same with `--engines webkit,chromium --phone`, turned halfway | passed |
-| Controls | `node tools/check-controls.mjs` | 31 of 31 in Chromium: touch cursor, simulated controller, pause with silence, skip with the voice stopping, F9, printing one page, leaving, the other language |
+| Controls | `node tools/check-controls.mjs` | 32 of 32 in Chromium: touch cursor, simulated controller, pause with silence, skip with the voice stopping, F9, printing one page, leaving, the other language |
 | Activities to the end | `node tools/check-play.mjs` | see the table in [functional-parity.md](functional-parity.md) |
 | Screens | `npm run check:screens` | 184 screens compared with the original, see below |
 | Busy server | `node tools/kit/check-limit.mjs` | played through with 8 requests per 4 seconds: 429, 429 with `Retry-After`, 503; and with 12 answers cut in half. 24 requests without a limit |
 | Website update | `node tools/kit/check-upgrade.mjs --old … --new dist/web` | passed in Chromium. There is no earlier release, so this build was presented as 0.9.0 first |
-| Speed | `node tools/kit/check-speed.mjs` | SPEED |
-| Android | `node tools/kit/check-android.mjs` | ANDROID |
+| Speed | `node tools/kit/check-speed.mjs` | 1.24 ms of processor time per picture (4 or less is enough), memory level over repeated play |
+| Android | `node tools/kit/check-android.mjs` | passed in Chrome 159 on an Android 15 emulator with real taps: five questions, phone turned, closed and opened again |
 | Linux packages | `node tools/kit/check-app.mjs --exe FILE` | 6 of 6 for the tar.gz and the AppImage; nothing asked from outside the app |
 | Windows packages | `tools/kit/check-wine.sh SETUP ZIP NEW_FOLDER` | WINE |
 | macOS packages | made by `tools/kit/dist-mac.mjs` | signatures and contents compared. **Never started** |
@@ -30,6 +30,15 @@ the picture of the same moment was kept. `docs/screens.json` lists every screen,
 Found and corrected this way: number circles 1 pixel off (Internet Explorer cut half pixels off), the films menu 9 pixels too high, the
 margins of the parents' pages, the spread of its icons, an arrow in the wrong column, and the arrow under the films 7 pixels too high.
 
-**Unresolved:** the colours inside the four films. The port shows the colours that FFmpeg decodes from the disc's Cinepak files. On the
+## Found by the Android check
+
+Chrome 159 closed the tab ("Aw, Snap!") at the second press by touch or controller. `source/cdweb/pointer.js` compared frames by their
+window, which stays the same when a frame opens another page, and passed an element of the closed page along. Playwright's Chromium did not
+crash, so `check-controls.mjs` now looks at the event itself; that check fails on the old code. The WebGL renderer also took 5 to 14 seconds
+per page to start on this phone. With canvas it takes about a third of a second.
+
+## Unresolved
+
+The colours inside the four films. The port shows the colours that FFmpeg decodes from the disc's Cinepak files. On the
 emulated Windows 98 PC they were different, for instance orange (224, 125, 48) where the file decodes to (213, 79, 19). The green value there
 seems to miss one part of the colour conversion, which points to the emulated video card. That was not proven.

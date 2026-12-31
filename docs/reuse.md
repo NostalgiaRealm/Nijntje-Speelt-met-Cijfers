@@ -28,6 +28,11 @@ Learned here, and already in the layer:
   frames in the wrong place with `zoom`, so it keeps the transform and the hairline at some sizes.
 - Compare moving screens by the moment: photograph the original first, then let the port take a series and keep the closest
   (`tour.mjs --match`). Photograph pages that go on by themselves with wait 0.
+- A frame keeps its window when it opens another page, so compare documents, not windows. An element of the closed page in an event for
+  the new one makes Chrome 159 close the tab; the older Chromium of Playwright does not show it. Try a new pointer layer in real Chrome.
+- Every page starts its own Ruffle. With WebGL that took 5 to 14 seconds per page on the Android emulator, with canvas a third of a second,
+  at the same speed afterwards.
+- The browser asks for the service worker itself and only once. `serveFrames` waits and registers again when a busy server refuses it.
 - Two frames that open together finish in any order. Ask `cdGame.page`, not the last entry of `cdGame.pages`.
 
 ## Nijntje Leert Lezen (2003, PC)

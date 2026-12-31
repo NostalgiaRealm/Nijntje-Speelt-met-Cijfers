@@ -7,12 +7,12 @@ What was checked, what differs from the 2003 CD-ROMs and what is still open. Ful
 | Activity | How | Languages |
 |---|---|---|
 | Counting and sums, spring, level 2 | five questions right, up a level | nl in every browser and package below, en in Chromium |
-| Counting and sums, all twelve question sets | PLAYCOUNT | |
-| Colouring | PLAYCOLOUR | |
-| Jigsaws | PLAYPUZZLE | |
+| Counting and sums, all twelve question sets | all right answers; levels 1 and 2 up a level, level 3 to the closing page | nl and en, Chromium |
+| Colouring | all four pictures, four areas coloured, on to the menu | nl and en, Chromium |
+| Jigsaws | all twelve solved | nl and en, Chromium |
 | Films, parents' pages, leaving | opened, compared on pictures, films started | nl and en |
 
-Browsers and packages: Playwright Chromium, Firefox and WebKit, phone screens in Chromium and WebKit, ANDROIDLINE, the Linux
+Browsers and packages: Playwright Chromium, Firefox and WebKit, phone screens in Chromium and WebKit, Chrome on an Android 15 emulator, the Linux
 packages, and the Windows packages under Wine. Results per check: [validation.md](validation.md).
 
 **Not tested:** native Windows, macOS (never started), a real phone or tablet, Safari on Apple hardware, a real controller, a real printer,
@@ -36,7 +36,7 @@ and the four films to their end.
 
 ## Open
 
-The colours inside the four films: [validation.md](validation.md#screens).
+The colours inside the four films: [validation.md](validation.md#unresolved).
 
 ## Left as it is on the disc
 
