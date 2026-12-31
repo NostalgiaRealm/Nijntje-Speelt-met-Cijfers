@@ -1,7 +1,11 @@
 # What the next port can use
 
-Shared copies are in `/home/rick/Documents/Work/Ports/references/page-and-flash/` (index: `references/shared-parts.md`). This
-repository has its own copy, so it builds alone.
+This repository is the base for CD-ROMs made of web pages and Flash. The shared list `references/shared-parts.md` in Work/Ports points
+here. Take it over with one command, run in this folder (`NEW` is the folder of the new port; nothing that exists there is replaced):
+
+```bash
+NEW="/path/to/the/new/port"; mkdir -p "$NEW" && rsync -aR --ignore-existing source/cdweb source/flash source/web source/game.js tools electron desktop deploy electron-builder.json package.json package-lock.json .gitignore "$NEW/"
+```
 
 | Part | What it does | Edit for a new game? |
 |---|---|---|
@@ -14,6 +18,17 @@ repository has its own copy, so it builds alone.
 | `tools/player.mjs` | plays intraQuest questions, jigsaws and colouring from the game's own answers (`Q`) | page names |
 | `tools/original/` | the same walk through the original on Windows 98 and through the port, for the screen comparison | `tour.js` |
 | `electron/` | desktop app; the scheme needs `allowServiceWorkers` | names |
+
+Learned here, and already in the layer:
+
+- Internet Explorer cut half pixels off (`pixelLeft`), let a page's own margins win from its frame's, and gave Flash its `vspace`.
+- It divided spare room in tables differently. `LAYOUT` in `source/game.js` holds a style rule per page; find the places by laying the
+  screens of both next to each other.
+- Chrome shows a hairline between pictures that touch when a page is scaled with a transform. `zoom` prevents that. Safari puts nested
+  frames in the wrong place with `zoom`, so it keeps the transform and the hairline at some sizes.
+- Compare moving screens by the moment: photograph the original first, then let the port take a series and keep the closest
+  (`tour.mjs --match`). Photograph pages that go on by themselves with wait 0.
+- Two frames that open together finish in any order. Ask `cdGame.page`, not the last entry of `cdGame.pages`.
 
 ## Nijntje Leert Lezen (2003, PC)
 

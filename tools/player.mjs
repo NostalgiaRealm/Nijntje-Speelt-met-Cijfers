@@ -45,18 +45,18 @@ export const open = (p, path) => p.page.evaluate((u) => { for (const w of window
 export async function toMenu(p, edition = 'nl') {
   await p.press(`#chooser button[data-edition=${edition}]`);
   await p.until(() => window.cdGame.pages.includes('p003010.html') && !document.getElementById('loading').offsetParent, null, 60000, 'the opening film'); await p.sleep(600);
-  await p.until(() => window.cdGame.pages.slice(-2).includes('p003040.html') || (window.cdGame.skip(), false), null, 20000, 'the main menu');
+  await p.until(() => window.cdGame.page === 'p003040.html' || (window.cdGame.skip(), false), null, 20000, 'the main menu');
   await p.sleep(3200); // The menu takes presses when its opening movement has ended (28 frames at 12 a second).
 }
 /** Presses a point of the 800 x 600 picture. */
 export async function pick(p, x, y) { const r = await p.page.evaluate(() => { const b = document.getElementById('screen').getBoundingClientRect(); return [b.left, b.top, b.width / 800]; }); await p.press([r[0] + x * r[2], r[1] + y * r[2]]); }
-export const page = (p) => p.page.evaluate(() => window.cdGame.pages.at(-1));
-export const reach = (p, name, ms = 15000) => p.until((n) => window.cdGame.pages.at(-1) === n, name, ms, name);
+export const page = (p) => p.page.evaluate(() => window.cdGame.page);
+export const reach = (p, name, ms = 15000) => p.until((n) => window.cdGame.page === n, name, ms, name);
 /** Plays until `done(state)`; `wrong(n)` says which answers to get wrong. Returns the pages seen. */
 export async function play(p, { done, wrong = () => false, listen = false, seconds = 60, onMove }) {
   const page = p.page, seen = [], end = Date.now() + seconds * 1000; let moves = 0;
   while (Date.now() < end) {
-    const s = await page.evaluate(() => ({ page: window.cdGame.pages.at(-1), line: window.cdGame.skippable() }));
+    const s = await page.evaluate(() => ({ page: window.cdGame.page, line: window.cdGame.skippable() }));
     if (s.page !== seen.at(-1)) seen.push(s.page);
     if (done(seen, moves)) return { seen, moves, ok: true };
     if (s.line && !listen) { await page.evaluate(() => window.cdGame.skip()); await page.waitForTimeout(120); continue; }

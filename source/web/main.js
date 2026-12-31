@@ -296,4 +296,4 @@ let frames = 0, since = performance.now();
 function tick(t) { requestAnimationFrame(tick); pollPad(t); frames++; if (t - since >= 1000) { if (ui.fps) $('fps').textContent = `${Math.round((frames * 1000) / (t - since))} fps`; frames = 0; since = t; } }
 sync(); layout(); requestAnimationFrame(tick);
 $('chooser').querySelector(`[data-edition=${likely}]`).focus({ preventScroll: true });
-window.cdGame = { ui, get host() { return host; }, get edition() { return edition; }, get running() { return running; }, packs: () => packs, windows, skip, skippable, watching, pointer, movePointer, down, up, lines: spokenLines, pages, errors, at, ready: () => started };
+window.cdGame = { ui, get host() { return host; }, get edition() { return edition; }, get running() { return running; }, packs: () => packs, windows, skip, skippable, watching, pointer, movePointer, down, up, lines: spokenLines, pages, errors, get page() { return pages.findLast((n) => n !== 'p_navigation.htm'); }, at, ready: () => started };

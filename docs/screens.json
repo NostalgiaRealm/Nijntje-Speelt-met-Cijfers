@@ -1,0 +1,2906 @@
+{
+ "reference": "Both discs (nl, en) in Internet Explorer 5 with Flash Player 5 on Windows 98 (86Box), 800x600 in 16-bit colour, opened by tools/original/tour.htm",
+ "port": "The browser build in Playwright Chromium at 800x600, the port's own buttons hidden with F9 (tools/original/tour.mjs)",
+ "gamma": 1,
+ "screens": [
+  {
+   "id": "menu",
+   "source": "html/regular/p003040.html",
+   "how": "the tour opens this page and takes the picture after 5 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/menu.png",
+   "port": "screens/port/menu.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "counting",
+   "source": "html/regular/p003050.html",
+   "how": "the tour opens this page and takes the picture after 7 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/counting.png",
+   "port": "screens/port/counting.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "counting-film-1",
+   "source": "html/regular/p003052a.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/counting-film-1.png",
+   "port": "screens/port/counting-film-1.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "counting-film-2",
+   "source": "html/regular/p003052b.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/counting-film-2.png",
+   "port": "screens/port/counting-film-2.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "counting-film-3",
+   "source": "html/regular/p003052c.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/counting-film-3.png",
+   "port": "screens/port/counting-film-3.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "counting-film-4",
+   "source": "html/regular/p003052d.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/counting-film-4.png",
+   "port": "screens/port/counting-film-4.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-11-start",
+   "source": "html/generated/p00305011i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-11-start.png",
+   "port": "screens/port/question-11-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-11",
+   "source": "html/generated/p00305011.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-11.png",
+   "port": "screens/port/question-11.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-12-start",
+   "source": "html/generated/p00305012i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-12-start.png",
+   "port": "screens/port/question-12-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-12",
+   "source": "html/generated/p00305012.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-12.png",
+   "port": "screens/port/question-12.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-13-start",
+   "source": "html/generated/p00305013i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-13-start.png",
+   "port": "screens/port/question-13-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-13",
+   "source": "html/generated/p00305013.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-13.png",
+   "port": "screens/port/question-13.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-21-start",
+   "source": "html/generated/p00305021i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-21-start.png",
+   "port": "screens/port/question-21-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-21",
+   "source": "html/generated/p00305021.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-21.png",
+   "port": "screens/port/question-21.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-22-start",
+   "source": "html/generated/p00305022i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-22-start.png",
+   "port": "screens/port/question-22-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-22",
+   "source": "html/generated/p00305022.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-22.png",
+   "port": "screens/port/question-22.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-23-start",
+   "source": "html/generated/p00305023i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-23-start.png",
+   "port": "screens/port/question-23-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-23",
+   "source": "html/generated/p00305023.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-23.png",
+   "port": "screens/port/question-23.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-31-start",
+   "source": "html/generated/p00305031i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-31-start.png",
+   "port": "screens/port/question-31-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-31",
+   "source": "html/generated/p00305031.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-31.png",
+   "port": "screens/port/question-31.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-32-start",
+   "source": "html/generated/p00305032i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-32-start.png",
+   "port": "screens/port/question-32-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-32",
+   "source": "html/generated/p00305032.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-32.png",
+   "port": "screens/port/question-32.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-33-start",
+   "source": "html/generated/p00305033i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-33-start.png",
+   "port": "screens/port/question-33-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-33",
+   "source": "html/generated/p00305033.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-33.png",
+   "port": "screens/port/question-33.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-41-start",
+   "source": "html/generated/p00305041i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-41-start.png",
+   "port": "screens/port/question-41-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-41",
+   "source": "html/generated/p00305041.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-41.png",
+   "port": "screens/port/question-41.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-42-start",
+   "source": "html/generated/p00305042i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-42-start.png",
+   "port": "screens/port/question-42-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-42",
+   "source": "html/generated/p00305042.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-42.png",
+   "port": "screens/port/question-42.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "question-43-start",
+   "source": "html/generated/p00305043i.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-43-start.png",
+   "port": "screens/port/question-43-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "question-43",
+   "source": "html/generated/p00305043.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/question-43.png",
+   "port": "screens/port/question-43.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "answer-wrong",
+   "source": "html/generated/p00305011.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/answer-wrong.png",
+   "port": "screens/port/answer-wrong.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    }
+   ]
+  },
+  {
+   "id": "answer-right",
+   "source": "html/generated/p00305011.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/answer-right.png",
+   "port": "screens/port/answer-right.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      115,
+      495,
+      685,
+      95
+     ],
+     "why": "Miffy walks along the bottom and bounces her ball on a clock of her own"
+    },
+    {
+     "box": [
+      700,
+      90,
+      80,
+      90
+     ],
+     "why": "the ice cream drips on a clock of its own"
+    },
+    {
+     "box": [
+      245,
+      322,
+      28,
+      28
+     ],
+     "why": "the green dot where the answer was pressed stands 1 or 2 pixels lower in the port"
+    }
+   ]
+  },
+  {
+   "id": "level-up-1",
+   "source": "html/generated/p00305011_up.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/level-up-1.png",
+   "port": "screens/port/level-up-1.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "level-down-1",
+   "source": "html/generated/p00305012_dwn.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/level-down-1.png",
+   "port": "screens/port/level-down-1.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "all-right-1",
+   "source": "html/generated/p0030501_finalgood.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/all-right-1.png",
+   "port": "screens/port/all-right-1.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "level-up-2",
+   "source": "html/generated/p00305021_up.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/level-up-2.png",
+   "port": "screens/port/level-up-2.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "level-down-2",
+   "source": "html/generated/p00305022_dwn.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/level-down-2.png",
+   "port": "screens/port/level-down-2.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "all-right-2",
+   "source": "html/generated/p0030502_finalgood.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/all-right-2.png",
+   "port": "screens/port/all-right-2.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "level-up-3",
+   "source": "html/generated/p00305031_up.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/level-up-3.png",
+   "port": "screens/port/level-up-3.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "level-down-3",
+   "source": "html/generated/p00305032_dwn.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/level-down-3.png",
+   "port": "screens/port/level-down-3.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "all-right-3",
+   "source": "html/generated/p0030503_finalgood.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/all-right-3.png",
+   "port": "screens/port/all-right-3.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "level-up-4",
+   "source": "html/generated/p00305041_up.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/level-up-4.png",
+   "port": "screens/port/level-up-4.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "level-down-4",
+   "source": "html/generated/p00305042_dwn.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/level-down-4.png",
+   "port": "screens/port/level-down-4.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "all-right-4",
+   "source": "html/generated/p0030504_finalgood.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/all-right-4.png",
+   "port": "screens/port/all-right-4.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "three-times-wrong",
+   "source": "html/generated/p003050_finalwrong.htm",
+   "how": "the tour opens this page and takes the picture at once; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/three-times-wrong.png",
+   "port": "screens/port/three-times-wrong.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "colouring",
+   "source": "html/generated/p003070.htm",
+   "how": "the tour opens this page and takes the picture after 7 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/colouring.png",
+   "port": "screens/port/colouring.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "colouring-1",
+   "source": "html/generated/p0030701.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/colouring-1.png",
+   "port": "screens/port/colouring-1.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "colouring-2",
+   "source": "html/generated/p0030702.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/colouring-2.png",
+   "port": "screens/port/colouring-2.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "colouring-3",
+   "source": "html/generated/p0030703.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/colouring-3.png",
+   "port": "screens/port/colouring-3.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "colouring-4",
+   "source": "html/generated/p0030704.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/colouring-4.png",
+   "port": "screens/port/colouring-4.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "colouring-1-red",
+   "source": "html/generated/p0030701.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/colouring-1-red.png",
+   "port": "screens/port/colouring-1-red.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzles-1",
+   "source": "html/generated/p0030801.htm",
+   "how": "the tour opens this page and takes the picture after 7 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzles-1.png",
+   "port": "screens/port/puzzles-1.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-11",
+   "source": "html/generated/p00308011.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-11.png",
+   "port": "screens/port/puzzle-11.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-12",
+   "source": "html/generated/p00308012.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-12.png",
+   "port": "screens/port/puzzle-12.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-13",
+   "source": "html/generated/p00308013.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-13.png",
+   "port": "screens/port/puzzle-13.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-14",
+   "source": "html/generated/p00308014.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-14.png",
+   "port": "screens/port/puzzle-14.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzles-2",
+   "source": "html/generated/p0030802.htm",
+   "how": "the tour opens this page and takes the picture after 7 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzles-2.png",
+   "port": "screens/port/puzzles-2.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-21",
+   "source": "html/generated/p00308021.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-21.png",
+   "port": "screens/port/puzzle-21.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-22",
+   "source": "html/generated/p00308022.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-22.png",
+   "port": "screens/port/puzzle-22.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-23",
+   "source": "html/generated/p00308023.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-23.png",
+   "port": "screens/port/puzzle-23.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-24",
+   "source": "html/generated/p00308024.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-24.png",
+   "port": "screens/port/puzzle-24.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzles-3",
+   "source": "html/generated/p0030803.htm",
+   "how": "the tour opens this page and takes the picture after 7 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzles-3.png",
+   "port": "screens/port/puzzles-3.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-31",
+   "source": "html/generated/p00308031.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-31.png",
+   "port": "screens/port/puzzle-31.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-32",
+   "source": "html/generated/p00308032.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-32.png",
+   "port": "screens/port/puzzle-32.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-33",
+   "source": "html/generated/p00308033.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-33.png",
+   "port": "screens/port/puzzle-33.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-34",
+   "source": "html/generated/p00308034.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-34.png",
+   "port": "screens/port/puzzle-34.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "puzzle-11-solved",
+   "source": "html/generated/p00308011.htm",
+   "how": "the tour opens this page, presses or fills in there, and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/puzzle-11-solved.png",
+   "port": "screens/port/puzzle-11-solved.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "films",
+   "source": "html/generated/p003060.htm",
+   "how": "the tour opens this page and takes the picture after 7 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/films.png",
+   "port": "screens/port/films.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "film-1-start",
+   "source": "html/regular/p0030601a.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/film-1-start.png",
+   "port": "screens/port/film-1-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "film-1",
+   "source": "html/regular/p0030601b.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/film-1.png",
+   "port": "screens/port/film-1.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      267,
+      185,
+      320,
+      240
+     ],
+     "why": "the film itself: its colours come out differently on the emulated PC than the disc's frames decode; the port follows the decoded frames (docs/validation.md)"
+    }
+   ]
+  },
+  {
+   "id": "film-2-start",
+   "source": "html/regular/p0030602a.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/film-2-start.png",
+   "port": "screens/port/film-2-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "film-2",
+   "source": "html/regular/p0030602b.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/film-2.png",
+   "port": "screens/port/film-2.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      267,
+      185,
+      320,
+      240
+     ],
+     "why": "the film itself: its colours come out differently on the emulated PC than the disc's frames decode; the port follows the decoded frames (docs/validation.md)"
+    }
+   ]
+  },
+  {
+   "id": "film-3-start",
+   "source": "html/regular/p0030603a.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/film-3-start.png",
+   "port": "screens/port/film-3-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "film-3",
+   "source": "html/regular/p0030603b.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/film-3.png",
+   "port": "screens/port/film-3.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      267,
+      185,
+      320,
+      240
+     ],
+     "why": "the film itself: its colours come out differently on the emulated PC than the disc's frames decode; the port follows the decoded frames (docs/validation.md)"
+    }
+   ]
+  },
+  {
+   "id": "film-4-start",
+   "source": "html/regular/p0030604a.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/film-4-start.png",
+   "port": "screens/port/film-4-start.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "film-4",
+   "source": "html/regular/p0030604b.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/film-4.png",
+   "port": "screens/port/film-4.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    },
+    {
+     "box": [
+      267,
+      185,
+      320,
+      240
+     ],
+     "why": "the film itself: its colours come out differently on the emulated PC than the disc's frames decode; the port follows the decoded frames (docs/validation.md)"
+    }
+   ]
+  },
+  {
+   "id": "parents",
+   "source": "html/regular/parents_frameset_pre.htm",
+   "how": "the tour opens this page and takes the picture after 2 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents.png",
+   "port": "screens/port/parents.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-02_1",
+   "source": "html/regular/parents_02_1.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-02_1.png",
+   "port": "screens/port/parents-02_1.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-02_2",
+   "source": "html/regular/parents_02_2.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-02_2.png",
+   "port": "screens/port/parents-02_2.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-03",
+   "source": "html/regular/parents_03.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-03.png",
+   "port": "screens/port/parents-03.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-04",
+   "source": "html/regular/parents_04.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-04.png",
+   "port": "screens/port/parents-04.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-05",
+   "source": "html/regular/parents_05.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-05.png",
+   "port": "screens/port/parents-05.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-05_1",
+   "source": "html/regular/parents_05_1.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-05_1.png",
+   "port": "screens/port/parents-05_1.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-06",
+   "source": "html/regular/parents_06.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-06.png",
+   "port": "screens/port/parents-06.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-06b",
+   "source": "html/regular/parents_06b.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-06b.png",
+   "port": "screens/port/parents-06b.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-07",
+   "source": "html/regular/parents_07.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-07.png",
+   "port": "screens/port/parents-07.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-08",
+   "source": "html/regular/parents_08.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-08.png",
+   "port": "screens/port/parents-08.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-09",
+   "source": "html/regular/parents_09.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-09.png",
+   "port": "screens/port/parents-09.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-11",
+   "source": "html/regular/parents_11.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-11.png",
+   "port": "screens/port/parents-11.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "parents-12",
+   "source": "html/regular/parents_12.htm",
+   "how": "the tour opens this page and takes the picture after 1 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/parents-12.png",
+   "port": "screens/port/parents-12.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ],
+   "difference": "text in the visitor's own Arial-like font with modern smoothing, so lines are up to 1 pixel lower and can break elsewhere; pictures, margins and columns were laid side by side and match"
+  },
+  {
+   "id": "leave",
+   "source": "html/regular/end_short.htm",
+   "how": "the tour opens this page and takes the picture after 7 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/leave.png",
+   "port": "screens/port/leave.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  },
+  {
+   "id": "goodbye",
+   "source": "html/regular/end.htm",
+   "how": "the tour opens this page and takes the picture after 3 s or more; moving pages: the port's picture of the same moment",
+   "reference": "screens/original/goodbye.png",
+   "port": "screens/port/goodbye.png",
+   "ignore": [
+    {
+     "box": [
+      0,
+      0,
+      24,
+      24
+     ],
+     "why": "the PC's mouse pointer, parked in the corner"
+    },
+    {
+     "box": [
+      0,
+      590,
+      800,
+      10
+     ],
+     "why": "the edge of the emulated screen and the tour's own mark"
+    }
+   ]
+  }
+ ],
+ "replaced": [
+  {
+   "original": "Windows Media Player object on the film pages",
+   "port": "source/cdweb/compat.js (film)",
+   "screens": [
+    "film-1",
+    "film-2",
+    "film-3",
+    "film-4"
+   ]
+  }
+ ],
+ "behavior": [
+  {
+   "id": "question-lines",
+   "source": "Q.Vraag in html/generated/items/p003050*1.js",
+   "how": "open the first question of every season and level, and note the first spoken film that starts",
+   "reference": "behavior/original/question-lines.json",
+   "port": "behavior/port/question-lines.json",
+   "evidence": "read from the item scripts"
+  }
+ ],
+ "cases": {
+  "first-start": [
+   "menu"
+  ],
+  "every-menu": [
+   "menu",
+   "counting",
+   "colouring",
+   "puzzles-1",
+   "puzzles-2",
+   "puzzles-3",
+   "films",
+   "parents"
+  ],
+  "settings": [
+   "parents-03"
+  ],
+  "in-game-menu": {
+   "none": "the original has no pause or Escape menu, only the house, Miffy and the door in the bar on the left"
+  },
+  "quit": [
+   "leave",
+   "goodbye"
+  ],
+  "failure": [
+   "answer-wrong",
+   "three-times-wrong",
+   "level-down-1"
+  ],
+  "result": [
+   "answer-right",
+   "all-right-1",
+   "level-up-1",
+   "puzzle-11-solved"
+  ],
+  "finished-game": {
+   "none": "the game has no completed state; the level is the only thing it remembers"
+  },
+  "reward": [
+   "all-right-1",
+   "all-right-2",
+   "all-right-3",
+   "all-right-4"
+  ],
+  "full-list": {
+   "none": "no list of the game has more rows than fit"
+  },
+  "longest-text": [
+   "parents-02_1",
+   "parents-04",
+   "parents-12"
+  ],
+  "control-states": [
+   "colouring-1-red",
+   "answer-right",
+   "parents-03"
+  ],
+  "new-save": {
+   "none": "the game's own scripts store the level in cookies and run unchanged; the parents' page parents-03 shows the same starting level (middle) in both"
+  },
+  "player-name": {
+   "none": "the game never asks for or shows a name"
+  },
+  "sounds": [
+   "question-lines"
+  ],
+  "given-once": {
+   "none": "there are no prizes, unlocks or payments that are kept"
+  },
+  "every-win": {
+   "none": "winning only moves the level up; nothing is owned"
+  },
+  "shop-and-locks": {
+   "none": "everything is open from the start"
+  },
+  "old-save": {
+   "none": "this is the first release of the port"
+  },
+  "unused-files": {
+   "none": "the original pages open every file themselves; files no page asks for are in docs/hidden-content.md"
+  }
+ }
+}

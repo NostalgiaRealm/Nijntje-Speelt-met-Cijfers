@@ -49,7 +49,8 @@ npm run serve
 
 ## Hosts that limit requests
 
-REQUESTS
+A first visit takes 12 requests to the language screen and 24 in all with one activity played, 48 MB (counted with a local server in
+Chromium, `tools/kit/check-limit.mjs --rounds count`). Each further activity is one download, each film one more.
 
 On `429` or `503` all downloads wait together, for the `Retry-After` time or a growing pause, and the page says that the server is busy.
 After the last try there is a button to go on. A download that ends early is asked for again.
