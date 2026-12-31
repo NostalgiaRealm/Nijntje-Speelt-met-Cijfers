@@ -22,7 +22,7 @@ export function createPacks(list, get, base) {
 }
 
 /** Lets worker.js answer the frames under `root` (…/cd/) from the packs. */
-export async function serveFrames({ worker, root, read }) {
+export async function serveFrames({ worker, root, read, wait }) {
   if (!navigator.serviceWorker) throw new Error('no service worker');
   navigator.serviceWorker.addEventListener('message', async ({ data, ports: [port] }) => {
     if (data?.cdFile === undefined) return;
@@ -33,7 +33,12 @@ export async function serveFrames({ worker, root, read }) {
     } catch { port.postMessage({ status: 503, type: 'text/plain', data: '' }); }
   });
   navigator.serviceWorker.startMessages();
-  const made = await navigator.serviceWorker.register(worker, { scope: root });
+  let made;
+  for (let tries = 0; !made; tries++) {
+    try { made = await navigator.serviceWorker.register(worker, { scope: root }); }
+    // The browser fetches the worker itself, and only once. `wait` ends when a busy server gives that file again.
+    catch (error) { if (tries > 7) throw error; await wait(); }
+  }
   const waiting = made.active ? null : made.installing || made.waiting;
   if (waiting) await new Promise((done, fail) => { const look = () => { if (waiting.state === 'activated') done(); if (waiting.state === 'redundant') fail(new Error('the worker did not start')); }; waiting.addEventListener('statechange', look); look(); });
 }

@@ -46,7 +46,8 @@ const started = (async () => {
   packs = createPacks(list, (url, size) => get(url, bytesOf(size)), release);
   packs.load('player').catch(() => {});
   if (!navigator.serviceWorker) throw new Error(T.noWorker);
-  await serveFrames({ worker: new URL('worker.js', release), root, read: (name) => packs.read(name) });
+  const worker = new URL('worker.js', release);
+  await serveFrames({ worker, root, read: (name) => packs.read(name), wait: () => get(worker.href, bytesOf()) });
 })();
 started.catch(() => {});
 
