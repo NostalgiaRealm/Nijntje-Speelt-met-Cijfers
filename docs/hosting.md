@@ -6,9 +6,9 @@ or in a folder, and is served at https://games.nostalgiarealm.com/nijntjecijfers
 ```text
 dist/web/
 ├── index.html, icons, manifest, THIRD-PARTY-NOTICES.txt
-├── v/1.0.0/          one folder per release, never changed after it is published
+├── v/1.0.1/          one folder per release, never changed after it is published
 │   ├── main.js, style.css, files.json, art/
-│   ├── worker.js     the service worker. It answers addresses below v/1.0.0/cd/, which do not exist on the server
+│   ├── worker.js     the service worker. It answers addresses below v/1.0.1/cd/, which do not exist on the server
 │   └── packs/        the disc's files and the Flash player in 18 gzip files
 └── films/            the four films per language, named after their content
 ```

@@ -1,7 +1,7 @@
 {
   "name": "nijntje-speelt-met-cijfers",
   "productName": "Nijntje Speelt met Cijfers",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Nijntje Speelt met Cijfers / Miffy Plays with Numbers (2003): the original pages and Flash films in a browser, on Windows, Linux and macOS.",
   "private": true,
   "type": "module",

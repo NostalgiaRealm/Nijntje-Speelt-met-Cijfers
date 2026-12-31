@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 (31 December 2026)
+
+- Fixed: the four films stayed black in WebKit browsers on Linux. They already played in Chromium and Firefox.
+- New checks for the films and for sound on a slow mobile connection.
+
 ## 1.0.0 (31 December 2026)
 
 First release. Nijntje Speelt met Cijfers and Miffy Plays with Numbers (2003) run in desktop and mobile browsers and as an app for Windows, Linux and macOS.

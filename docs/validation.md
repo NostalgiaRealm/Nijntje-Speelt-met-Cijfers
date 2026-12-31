@@ -1,6 +1,7 @@
 # Validation
 
-How to repeat each check, and the results of 31 December 2026 for 1.0.0. Start everything that can sound through `quiet-audio` (AGENTS.md).
+How to repeat each check, and the results of 31 December 2026. Films, sound on a mobile line, browsers, phone screens, controls, website update and the packages were
+run on 1.0.1 (the sound check just before its version number was set), the rest on 1.0.0: only the start of films changed. Start everything that can sound through `quiet-audio` (AGENTS.md).
 "Passed" covers what the check does and no more. Summary and differences: [functional-parity.md](functional-parity.md).
 
 The kit checks play the same round: main menu, counting, spring, the counting film skipped, five questions right, the step up in level, a
@@ -14,10 +15,10 @@ changed setting, everything closed and opened again.
 | Activities to the end | `node tools/check-play.mjs` | 67 of 67 in each language: every question set, jigsaw and colouring picture to its end, 39 other pages opened |
 | Screens | `npm run check:screens` | 184 screens compared with the original, see below |
 | Busy server | `node tools/kit/check-limit.mjs` | played through with 8 requests per 4 seconds: 429, 429 with `Retry-After`, 503; and with 12 answers cut in half. 12 requests to the start screen and 24 in all without a limit |
-| Website update | `node tools/kit/check-upgrade.mjs --old … --new dist/web` | passed in Chromium. There is no earlier release, so this build was presented as 0.9.0 first |
+| Website update | `node tools/kit/check-upgrade.mjs --old … --new dist/web` | from 1.0.0 to 1.0.1, passed in Chromium |
 | Speed | `node tools/kit/check-speed.mjs` | 1.24 ms of processor time per picture (4 or less is enough), memory level over repeated play |
-| Films (after 1.0.0) | `node tools/check-films.mjs`, also with `--refuse` | the first second of all four films in both languages in Chromium, Firefox and WebKit. In 1.0.0 every film stayed black in WebKit on Linux |
-| Sound on a mobile line (after 1.0.0) | `node tools/check-slow.mjs`; `--engine firefox --lines 4g`, the same for webkit | simulated lines, not a real phone: 0 ms lost and 0 refills late in 58 to 59 s of sound; 20 s of film without a stall. 4G in all three, 3G in Chromium. With `--block` it fails, as it should |
+| Films | `node tools/check-films.mjs`, also with `--refuse` | the first second of all four films in both languages in Chromium, Firefox and WebKit. In 1.0.0 every film stayed black in WebKit on Linux |
+| Sound on a mobile line | `node tools/check-slow.mjs`; `--engine firefox --lines 4g`, the same for webkit | simulated lines, not a real phone: 0 ms lost and 0 refills late in 58 to 59 s of sound; 20 s of film without a stall. 4G in all three, 3G in Chromium. With `--block` it fails, as it should |
 | Android | `node tools/kit/check-android.mjs` | passed in Chrome 159 on an Android 15 emulator with real taps: five questions, phone turned, closed and opened again |
 | Linux packages | `node tools/kit/check-app.mjs --exe FILE` | 6 of 6 for the tar.gz and the AppImage; nothing asked from outside the app |
 | Windows packages | `tools/kit/check-wine.sh SETUP ZIP NEW_FOLDER` | setup and zip under Wine 11.23: visible first screen at both cold starts, the round played, closed and played again with the setting kept |
