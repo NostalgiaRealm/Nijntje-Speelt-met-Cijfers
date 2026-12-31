@@ -1,0 +1,82 @@
+Port Nijntje Speelt met Cijfers (2003, PC) to the browser and to Windows, Linux and macOS
+==========================================================================================
+
+Rick asked (30 December 2026): "Port these games into separate ports. Check first if there's overlap between them"
+(seven Nijntje folders). This is the port of one of them, in one chat of its own.
+
+Project folder: /home/rick/Documents/Rebuilds/Nijntje Speelt met Cijfers (2003, PC)
+Shared rules:   /home/rick/Documents/Work/Ports/AGENTS.md and every file in preferences/ next to it.
+The shared rules win over this file. They hold the standing permission to publish.
+
+Goal
+----
+Complete the whole port: recover the pages and scripts, implement, fix, test, publish and check it live. Work in one
+chat through every milestone. Test to the shared scope (preferences/functional-parity.md), not full parity. Compare
+every original screen, including the ending (preferences/original-screen-comparison.md). Finished means:
+- the browser game is live on games.nostalgiarealm.com with both languages behind one address,
+- its Ready to Play card is published in every website language, with an active gameplay screenshot and no version,
+- Windows, Linux and macOS downloads and the recovered source are released on GitHub NostalgiaRealm and GitLab
+  Nostalgia_Realm,
+- all of that is checked signed out.
+A permission check that blocks a step is never worked around: finish the rest and ask Rick.
+
+1. Editions: one game, two languages
+------------------------------------
+  Folder          Language  Title                                      Source
+  game-data/nl    Dutch     Nijntje Speelt met Cijfers (2003)          /mnt/Storage/Cloud/YouTube/Games/Nijntje Speelt met
+                                                                       Cijfers (2003, PC); ISO SHA-256 62d92e16f756d679…
+  game-data/en    English   Miffy Plays with Numbers (GSP and Palm     https://archive.org/details/miffy-num
+                            Media, 2003)                               ISO SHA-256 3397dd01f3d10d98…
+The same pages and scripts with other speech, films, titles and parents' texts. Files both have are stored once.
+Other languages were looked for and not found. Miffy's World of Colours and Shapes (https://archive.org/details/
+miffys-world) uses the same page system but is another game and stays out.
+Original media are read-only.
+
+2. What the port is built on
+----------------------------
+The game has no program of its own. It is a set of web pages for Internet Explorer 5 to 6: JavaScript on DynAPI and the
+maker's "intraQuest" question engine, Flash 4 and 5 films, and four AVI films. No port or decompilation was found
+(GitHub, GitLab, web, 30 December 2026). So the original pages, scripts and Flash films run unchanged:
+- source/cdweb/ (general, also for Nijntje Leert Lezen) serves the disc's files to the browser and gives the pages the
+  parts of Internet Explorer they use;
+- Ruffle (MIT / Apache 2.0) runs the original Flash films. Reason: the films hold their own scripts, tweens, sound and
+  text, Flash 4/5 is fully inside what Ruffle supports, and a conversion would be a rewrite. Tried first on the real
+  films (menu, counting page, puzzle) before anything else was built;
+- the AVI films are encoded once to MP4 and WebM.
+No rewritten game logic. The recovered Flash scripts and a page map are in original-game-decompiled/.
+Side programs (autorun.exe and the English edition's Launcher.exe) are decompiled as well, before the release tag. The
+port does not run them: they only open the first page.
+
+3. The game
+-----------
+Page 800x600. Opening film, main menu with four activities and a bar with house, parents and door.
+- Counting and doing sums: four seasons, three levels each, five questions per page; three or more right goes up.
+- Colouring a picture with five colours, four pictures.
+- Puzzles: four per level, three levels. The level follows the results.
+- Films: four stories.
+- Colouring pages to print, after the last level.
+- Parents' information. The door asks whether to stop, then a goodbye.
+The exact screen list lives in docs/screens.json.
+
+4. Player-facing additions
+--------------------------
+- Language screen on every start, made from the game's own art, also for returning players, web and desktop.
+- Finger moves the game's pointer on touch devices, on by default (as Kolder Keuken and RedCat Kleuter 1.2.0).
+- Full controller support, F9, skip button setting, pause, fullscreen, volume, install as an app.
+- Printing of the colouring pages works in the browser and in the desktop versions.
+- Hidden or unused content only behind the cogwheel, and only what the discs really hold.
+- Loading keeps to preferences/web-host-request-limits.md: a few packs, never one request per picture.
+- 4 ms of processor time or less per picture. No long automated runs. No player names in the original, so none here.
+
+5. Base for the sister game
+---------------------------
+Nijntje Leert Lezen (2003, PC) has the same page system and asks for Flash 6. It gets its own chat later. Keep
+source/cdweb/ and the packer free of anything about this game; the game's part is passed in (source/game.js). Open a
+few of its activities with the same layer and write what is missing in docs/reuse.md. Bring general parts back to
+Work/Ports/references/ before the release. Tools go to the game's archive.
+
+6. Working on this computer
+---------------------------
+No sound and no windows on Rick's desktop: references/quiet-audio and a hidden display. Never mute or change volume.
+Downloads need no approval and go through download_limits.py. Only a CAPTCHA or a sign-in needs Rick.
+Other chats' folders, jobs and files stay untouched. Heavy jobs run at low priority.

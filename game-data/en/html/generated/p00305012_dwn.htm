@@ -1,0 +1,73 @@
+<html>
+<head>
+<title>nijntje speelt met cijfers</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+</head>
+
+<!--
+<script src="lib/dynapi.js"></script>
+<script src="lib/dutch.js"></script>
+<script src="lib/style.js"></script>
+<script src="items/miffy_reset.js"></script>
+-->
+
+<script>
+
+function end_flash()
+{
+	//Q_NijntjeNiveau=DynAPI.cookies.saveCookie("Niveau", '1', 999);	// ?? Dit is gewoon een fout
+	setTimeout('end_flash2()', 1000);
+}
+
+function end_flash2()
+{
+	//self.location.href="../regular/p003052a.htm";				// ?? dit is ook fout!
+	self.location.href="../generated/p00305011i.htm";
+}
+
+
+function Browser() {
+	var b=navigator.appName
+	if (b=="Netscape") this.b="ns"
+	else if (b=="Microsoft Internet Explorer") this.b="ie"
+	else this.b=b
+	this.version=navigator.appVersion
+	this.v=parseInt(this.version)
+	this.ns=(this.b=="ns" && this.v>=4)
+	this.ns4=(this.b=="ns" && this.v==4)
+	this.ns5=(this.b=="ns" && this.v==5)
+	this.ns6=(this.b=="ns" && this.v==6)
+	this.ie=(this.b=="ie" && this.v>=4)
+	this.ie4=(this.version.indexOf('MSIE 4')>0)
+	this.ie5=(this.version.indexOf('MSIE 5')>0 || this.version.indexOf('MSIE 6')>0)
+	this.ie55=(this.version.indexOf('MSIE 5.5')>0)
+	this.dom=((document.createRange&&(document.createRange().createContextualFragment))?true:false)
+	this.min=(this.ns||this.ie)
+	var ua=navigator.userAgent.toLowerCase()
+	if (ua.indexOf("win")>-1) this.platform="win32"
+	else if (ua.indexOf("mac")>-1) this.platform="mac"
+	else this.platform = "other"
+}
+is=new Browser()
+
+if(is.ns) setTimeout('end_flash()', 25000);
+</script>
+
+<body background="images/background1.gif" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0">
+<table width="550" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td height="60">&nbsp;</td>
+    <td height="60">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="70">&nbsp;</td>
+    <td width="480"><object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=4,0,2,0" width="480" height="480">
+        <param name=movie value="../regular/media/miffy_rain.swf">
+        <param name=quality value=high>
+        <embed src="../regular/media/miffy_rain.swf" quality=high pluginspage="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" type="application/x-shockwave-flash" width="480" height="480">
+        </embed> 
+      </object></td>
+  </tr>
+</table>
+</body>
+</html>

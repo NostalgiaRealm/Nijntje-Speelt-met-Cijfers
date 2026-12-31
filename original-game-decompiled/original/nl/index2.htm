@@ -1,0 +1,90 @@
+<html>
+<head>
+<title>Nijntje</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<META HTTP-EQUIV="imagetoolbar" CONTENT="no">
+</head>
+
+
+<script language="JavaScript">
+<!--
+  top.opener=top;
+
+function MachakFull(Ie,other){
+	var sx = screen.width;
+	var sy = screen.height;
+
+	if(sx<800 || sy<600) // scherm is te klein
+	{
+		alert('Je beeldscherm resolutie is te laag.\nStel je monitor in op minimaal 800x600 en start het programma opnieuw op.');
+		self.close();
+	}
+	else	// scherm is ok.
+	{
+	target = parseFloat(navigator.appVersion.substring(navigator.appVersion.indexOf('.')-1,navigator.appVersion.length));
+
+	if((navigator.appVersion.indexOf("Mac")!=-1) &&(navigator.userAgent.indexOf("MSIE")!=-1) && (parseInt(navigator.appVersion)==4))
+	{
+		window2=open(other,"sub",'scrollbars=yes,fullscreen=yes');
+	}
+	else
+	{
+	if (target >= 4){
+		if (navigator.appName=="Netscape")
+		{
+   			var window2=open(other,"MachakFull",'width='+sx+',height='+sy+',fullscreen=yes,scrollbars=no','fullscreen=yes');
+	window2.moveTo(0,0);
+		}
+		if (navigator.appName=="Microsoft Internet Explorer")
+			window2=open(Ie,"MachakFull","fullscreen=yes,scrollbars=no");
+		}
+	else window2=open(other,"sub",'fullscreen=yes,scrollbars=no');
+}
+}
+}
+//-->
+</script>
+
+
+<body bgcolor="#FE4000" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" onLoad="blur()">
+
+<SCRIPT LANGUAGE="JavaScript">
+
+/*
+if (
+	(navigator.appName == "Microsoft Internet Explorer" &&
+    	 navigator.appVersion.indexOf("Mac") == -1 && 
+    	 navigator.appVersion.indexOf("3.1") == -1) 
+	||
+	(navigator.plugins && 
+	navigator.plugins["Shockwave Flash"])
+          || navigator.plugins["Shockwave Flash 2.0"]
+	)
+{
+*/
+	MachakFull('html/regular/BuitenFS_mainholder.htm','html/regular/BuitenFS_mainholder.htm');
+/*
+}
+else
+{
+	alert('This program uses the free plug-in MacromediaPlayer Flash 5. In case installation from CD is not possible, you can download the plug-in at www.macromedia.com.\nAnswers to any questions that rise about this plug-in are also available at this site.');
+//	window.location="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash";
+	window.location="html/regular/down_load.htm";
+}
+*/
+
+</SCRIPT>
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0" height="100%" align="center">
+  <tr bgcolor="#FE4000"> 
+    <td> 
+      <div align="center">
+        <p><a href="javascript:MachakFull('html/regular/BuitenFS_mainholder.htm','html/regular/BuitenFS_mainholder.htm')">Nijntje</a> 
+          (flash intro)</p>
+      </div>
+    </td>
+  </tr>
+</table>
+</body>
+</html>

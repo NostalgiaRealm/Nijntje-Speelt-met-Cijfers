@@ -1,0 +1,13 @@
+node_modules/
+dist/
+release/
+/work/
+/original/
+original-game-decompiled/analysis-projects/
+original-game-decompiled/logs/
+__pycache__/
+.claude/
+.env
+.env.*
+*.pem
+*.key

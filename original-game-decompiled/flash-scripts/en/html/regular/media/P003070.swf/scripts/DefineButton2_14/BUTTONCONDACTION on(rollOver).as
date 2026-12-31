@@ -1,0 +1,11 @@
+on(rollOver){
+   tellTarget("audio")
+   {
+      gotoAndStop(1);
+      stopAllSounds();
+   }
+   tellTarget("audio")
+   {
+      gotoAndStop("02");
+   }
+}

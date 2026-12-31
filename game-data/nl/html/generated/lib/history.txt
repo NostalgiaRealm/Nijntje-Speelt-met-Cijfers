@@ -1,0 +1,295 @@
+History - Lib & models  
+
+  
+  
+1.106  New Release (2002-01-30 11:49:54):  
+  
+- fout in mpc color model opgelost. Hopelijk zijn hiermee de problemen in elobase opgelost 
+- 2 Teun-modellen gemaakt. Kijk hier en hier. 
+- elobase thema aangepast zodat het geen achtergrond plaatjes meer gebruikt 
+- Multiple choice Campus model gemaakt. Kijk hier: http://www.intraquest.nl/models/campus_werkhouding.html 
+- Switch Campus model gemaakt 
+- lege tekstvelden in fill-in-blanks worden goed verwerkt. 
+- Text Select-blanks model gemaakt. Superhandig. Je voert een tekst in en een lijstje woorden die de leerling moet invullen en de vraag is klaar. Kijk ook hier: http://www.intraquest.nl/models/voorbeeld.php?id=42 
+- text fill in blanks laat alleen feedback bij goed antwoord zien als dit gedefinieerd is 
+- web_blue thema gemaakt. Heeft geen achtergrond plaatjes en is daarom 10 keer zo snel (bij wijze van spreken). Wel de moeite waard om rekening mee te houden. 
+- chemical model voorbeeld vind je hier: http://www.intraquest.nl/models/voorbeeld.php?id=4 
+- voorbeeld van numerical match graph model vind je hier: http://www.intraquest.nl/models/voorbeeld.php?id=40 
+- html.replace onder netscape werkend gemaakt 
+- campus model verbeterd. Random volgorde en cijfertjes toegevoegd. Kijk hier: http://www.intraquest.nl/models/voorbeeld.php?id=41 
+- keyboardhandler (nodig voor chemie) werkt nu ook in frameset 
+- ItemInfo en FileName in chemical model toegevoegd. 
+- match graph model geschreven 
+  
+1.105  New Release (2002-01-15 12:29:58):  
+  
+- layers in match model hebben standaard lettertype 
+- je kunt lengte van invulveld in text-fill-in-blanks instellen 
+- flash popup is niet meer 'wegklikbaar', maar houdt altijd de focus. Dit omdat wegklikken niet mogelijk is. 
+- in presentation model blijven de labels binnen het scherm en kun je achtergrondkleur van popups instellen. 
+- presentation model verbeterd. Je kunt nu de vormgeving van de popups instellen 
+- irritante vastloper in fill-in-blanks gerepareerd 
+- elobase mpc model gemaakt 
+- chemisch model werkt goed. Kijk hier 
+- keyboard handler herschreven 
+- chemische invoer volledig herschreven 
+- archangelis popup gemaakt. Test het op http://www.intraquest.nl/models/speech.html. Je hebt een plugin nodig. Die vind je hier: http://www.archangelis.com/voices/arch_nl.exe 
+  
+0.104  New Release (2001-12-10 13:59:12): ook voor Lite  
+  
+- text fill in blanks breekt regel goed af als er font tag instaat 
+- foutje in point and click (door encryptie) verbeterd 
+- - in spellingscontrole werkt goed 
+- page loading melding taalafhankelijk gemaakt 
+- specific remove in dynAPI aangepast. Hierdoor geen fouten in netscape waardoor chem popup werkt (speciaal voor Thijs) 
+- in netscape schermpjes niet verkleinen om knoppen zichtbaar te houden 
+  
+1.103  New Release (2001-11-27 10:57:57): ook voor lite  
+  
+- showscore taalafhankelijk gemaakt 
+- variabele Q_Language toegevoegd. Deze variabele geeft de huidige taalinstelling weer 
+- invoer van accenten is afhankelijk van de plek cursor (onder ie) 
+  
+1.102  New Release (2001-11-26 14:05:04): ook voor lite  
+  
+- filter " uit invoer om foutmeldingen te voorkomen in het fill-in-blanks model 
+- maximale invoerlengte in textvelden tot 255 tekens beperkt. Bespaart ons wat rare fouten. 
+- draggen van bijvoorbeeld popupscherm heeft geen rare 'sprongen' meer. (zie testrapport) 
+- keywords in textmodellen zijn nu volgorde gevoelig. Met ignore order kun je dit uitzetten 
+- tel presentation en information model niet mee in score verwerking 
+- In textmodellen geeft de combinatie van 'check accents' en/of 'check case' en/of 'check punctuation' + 'check spelling' een spellingcorectie waarin de accenten, leestekens en/of hoofdletters als fouten worden aangeduid zonder afzonderlijke boodschappen. 
+- Na het aanroepen van de functies 'change answer' en 'change question' worden de schermpjes alleen nog maar gepositioneerd ten opzichte van het 'question-scherm'. Het question-scherm blijft op dezelfde plek staan. 
+- in presentation model kun je instellen of je de popup alleen wil laten verdwijnen door naast de popup te klikken, of dat je dan ook de nieuwe popup wilt openen 
+- punt achter invulveld in textmodellen weggehaald 
+- In fill-in-blanks model geef je nu gewoon het nummer van het antwoord veld en niet het nummer -1 
+- klein foutje in het afbreken van woorden in fill-in-blanks model opgelost 
+  
+1.101  New Release (2001-11-20 14:14:20): tevens voor lite  
+  
+- in show score model kun je voldoende nu ook goed of fout rekenenen. 
+- rood en groen leesbaar gemaakt in de thema's red_gradient en green_radient 
+- het 'sizen' van popus verbeterd 
+- presentation model gemaakt. Zie http://www.intraquest.nl/models/voorbeeld.php?index=1&id=37 
+  
+1.1  New Release (2001-11-13 11:44:47): Lib voor Lite  
+  
+- thema's bijgemaakt 
+- sort horizontal geeft mooiere feedback 
+- fill in blanks model geeft mooiere feedback 
+- >-999 werkt in numerical modellen 
+- image zoom popup werkt goed 
+- onderschriften bij popups werken 
+- page loading.. laten zien bij het laden van pagina 
+- doe alleen een update van de titelbalk (voor de coach) als er ook iets te versturen is. Systeem wordt hierdoor betrouwbaarder omdat er minder snel iets gemist wordt. Ook zou (kan dat Teun?) de localcoach vaker kunnen pollen, omdat er minder vaak iets verwerkt moet worden. Is wel minder mooi 
+- control-:-e geeft ë in tekstveld in internet explorer 
+- multiple choice sound model stottert niet meer bij feedback 
+  
+1.012  New Release (2001-10-29 13:59:31):  
+  
+- Q_HIDETIP als globale variabele toegevoegd. Hiermee 'hide' je een popup als een nieuwe vraag geopend wordt 
+- y-coordinaat popup is vanaf browserbalk, niet vanaf bovenkant pagina 
+- miffy puzzle model verbeterd. Als je nu een stukje probeert te verslepen nadat de puzzle klaar is krijg je geen foutmelding meer 
+- Indicate Select Sound kan nu ook rechts uitlijnen (nodig voor arabische teksten) 
+- follow up bij optie werkt weer 
+- alleen het 'summary' veldje wordt nu door gegeven aan de local coach. De rest van de infostring vervalt. 
+- in show score model kun je de score resetten op de pagina 
+- cookies hoofdletter onafhankelijk gemaakt 
+- popup bij question open wordt maar 1 keer getoond en niet 2 keer (hierdoor kreeg je het stotteren in cinop) 
+- change answer, question en feedback popups werken nu goed. 
+  
+1.011  New Release (2001-10-09 16:20:20): veel verbeteringen in local coach  
+  
+- tip opvragen en vraag afbreken wordt nu ook geregistreerd 
+- syntax naar LC (voorheen TP) aangepast 
+- LC geeft nu geen = teken op titelbalk als het missende teken een | teken is. 
+- het mysterie van de missende letter en het TP opgelost 
+- control bar bij avi popup weggehaald 
+- speciaal voor Thijs: de chem popup werkt weer 
+- popupiconen lichten goed op bij mouseover 
+- in textpopup scrollt naar beneden als er geen highlight is 
+  
+1.010  New Release (2001-10-02 11:32:55):  
+  
+- mouseovers worden weer goed weergegeven. (was ook een fout in de beta) 
+- de text popup werkt weer. Kennelijk is er bij de komst van de betaversie iets fout gegaan 
+- Nijntje puzzle model verbeterd. Score wordt nu beter bijgehouden. 
+- In de miffy modellen taart.gif door pie.gif vervangen 
+- style.js van overbodige commentaren ontdaan. 
+  
+1.009  New Release (2001-09-25 16:19:25):  
+  
+- buffering voor localcoach verbeterd. =-teken geeft afgebroken titelstring aan. 
+- verwijzing naar cookies.js en keyboard.js weggehaald om onder netscape goed te blijven werken 
+- local coach geeft betere update. elke 1 s verandert de titelbalk 
+- local coach geeft betere update. elke 1 s verandert de titelbalk 
+- je krijgt nu automatisch scrollbars in netscape als het scherm te klein is 
+- tip teksten geven geen foutmelding meer als er geen scrollbar is 
+  
+1.008 beta  New Release (2001-09-24 13:37:46): omdat ik nieuwe code van internet gebruik een beta versie. versie 1.007 bewaar ik zelf en kan ik altijd terugzetten.  
+  
+- dynapi_2001_08_14 van internet gedownload en veel code vervangen. Daarom is er nu een beta versie 
+- setHTML voor netscape aangepast. Soms zag je geen tekst in venster; nu wel 
+- communicatie met local coach verbeterd 
+- Popup krijgt focus op verzonken pagina als feedback gesloten wordt 
+- Multiple Response model aangepast. Met de eigenschap question.test kun je zorgen dat na 1 feedback de vraag sluit. 
+- show score model aangepast. Je kunt nu met #total, #red, #yellow en #green in de tekst de score's krijgen. Bovendien kun je de score balkjes verbergen. 
+- local coach toegevoegd. geeft data door 
+- lsop theme gemaakt 
+  
+1.007  New Release (2001-09-17 15:51:13):  
+  
+- Bij miffy puzzle model ga je na het beantwoorden van 3 goede puzzle's een niveau hoger 
+- Set Score ID popup gemaakt. Hiermee zet je het score-ID; de categorie waarbinnen de score van de vraag wordt opgeslagen. 
+- bij miffy puzzle en miffy kleurplaat model gemaakt dat aan het eind met een muisklik, of na 15 seconde de volgende pagina wordt gestart 
+- flash popup aangepast. Je moet nu breedte en hoogte aangeven van de flashmovie die je wilt zien. 
+- Q_LCen toegevoegd. Hiermee zet je local coach aan 
+- afspelen van videopopups verbeterd 
+- resizen scrollbar klopt met toolbar en dragbar 
+  
+1.006  New Release (2001-07-12 10:43:18): Cinop  
+  
+- cookies in style.js ondergebracht 
+- cookie popup gemaakt 
+- cookiefunctie aangepast. Ondersteund nu ook TP 
+- sound indicate model kan opties rechts tonen 
+  
+1.005  New Release (2001-07-06 18:21:51): zebra  
+  
+- epos text standard model werkt nu met een textlist voor synoniemen 
+- nieuwe follow-up structuur in lib aangebracht 
+- alle modellen verandert voor nieuwe follow up structuur 
+- Q_ScoreCookieReset=true; reset de score 
+  
+1.004  New Release (2001-07-06 10:48:51):  
+  
+- doolhof model verbeterd 
+- vervolgvraag afhandeling werkt nu correct (FUF1 alleen na een gedefinieerd fout antwoord) 
+- indicate modellen letten nu op grootte van options 
+- je kunt filter uitvoeren op div 
+- zwart randje in match model word nu goed weergegeven. 
+  
+1.003  New Release (2001-07-04 15:07:04):  
+  
+- font als style tag wegschrijven. Werkt beter onder NS 
+- mousepointers in drag modellen aangepas 
+- dynapi aangepas. kan nu borders om divs aanbrengen 
+- rood en groenkleur thema afhankelijk gemaakt 
+- multiple select en multiple select sound model verbeterd. Groen verkleuren levert geen verspringen meer op en code is compacter 
+  
+1.002  New Release (2001-07-04 11:10:03): memoryleak 100 tot 200 kb per reload  
+  
+- borders van schermpjes worden alleen gemaakt als ze nodig zijn. Memoryleak kleiner en sneller 
+- resizen van buttondiv klopt 
+- scrollbar wordt pas gemaakt als hij nodig is. Hierdoor boel sneller (hoop ik) en minder grote memoryleak (hoop ik) 
+  
+1.001  New Release (2001-06-28 12:36:56):  
+  
+- ID checks niet meer hoofdletter gevoelig 
+- sorthorizontal achtergrond goed gezet (binnen thema) 
+- enter werkt! Als je enter drukt in een tekstveld krijg je evalutie 
+  
+1.000  New Release (2001-06-27 15:53:13): lib getal en ruimte  
+  
+- setHTML aangepast. Als het goed is krijg je nu geen #@#039; maar een ' 
+- miffy color model verbeterd. 
+- bij variabele modellen wordt geen foutmelding meer gegeven als er geen min of max gedefinieerd is 
+- vraag met vervolgvraag wordt nu weergegeven na popup flash of function yes/no vraag als Q_NextS=true 
+  
+0.915  New Release (2001-06-25 17:12:49):  
+  
+- check.js gemaakt. Checkt of ID kloppen en of items nog geldig zijn 
+- in multiple choice variable model werkt verwijzig naar #function nu ook 
+- setFocus bij textform verbeterd. Veel fouten (Q.AA[1].textdiv.doc.form1_x has no properties.) zijn hiermee opgelost. 
+- multiple choice modellen kunnen arabisch (radiobutton rechts) 
+  
+0.914  New Release (2001-06-25 09:30:43):  
+  
+- nog wat dingen gedaan terwijl internet uit de lucht was 
+  
+0.913  New Release (2001-06-19 14:41:39):  
+  
+- afrondingsfout opgelost bij getallen met nul cijfers cignificant 
+- num_get_deci uit getaleneenheid.js in style.js opgenomen 
+- klikpositionering klopt na scrollen (mouse.js) 
+  
+0.912  New Release (2001-06-19 09:07:49):  
+  
+- miffy Color model gemaakt 
+- miffy Sort objects Puzzle model gemaakt 
+- resizen met dragbar en toolbar klopt nu 
+- omhoog scrollen weg 
+  
+0.911  New Release (2001-06-14 14:14:20):  
+  
+- scroll omhoog bij verzonken vraag na beantwoorden 
+- indicate select sound doet het alleen als je iets aanvinkt. 
+- scrollbar verdwijnt na lange vraag te sluiten 
+- iets met picture positionering verbeterd om compatibel te blijven met oude vragen. 
+  
+0.910  New Release (2001-06-13 15:04:30):  
+  
+- ALLE modellen aangepast. Je kunt de picture nu veel mooier positioneren. (dankzij lst) 
+- sort object to hotspot vernieuwd. Area heeft nu 'registration point'. Dit kan centre of top left zijn. 
+  
+0.909  New Release (2001-06-13 13:49:44):  
+  
+- sort objects to hotspot de hotspot aanduiding niet meer hoofdlettergevoelig 
+- themes toegevoegd. Supermakkelijk eigen opmaak maken 
+- Q_Bord=true of Q_Bord=false. Hiermee geef je aan of je een randje wil om je vragen 
+  
+0.908  New Release (2001-06-12 17:47:58):  
+  
+- positionering bij puzzle model verbeterd. 
+- puzzle model werkt nu goed (er was iets fout met het drag-end event waardoor het plaatje aan de cursor bleef plakken). 
+  
+0.907  New Release (2001-06-12 10:18:19):  
+  
+- show score indicate modellen gemaakt 
+- indicate modellen schrijven score weg in cookie 
+- bij indicate model mouse-event weggehaald na laatste vraag (je kunt dus alleen het schuifje bewegen als je antwoord mag geven). 
+- text multiple response geeft geen foutmelding meer bij lege veldjes 
+- bij multiple response modellen wordt bij een goede optie deze optie groen EN komt er een vinkje voor. 
+  
+0.906  New Release (2001-06-11 14:09:12):  
+  
+- geanimeerde vuilnisbak in show score model 
+- Q_Score aangemaakt. Hiermee geef je aan of de vragen meetellen voor de score. 
+- num_get_deci (functie) in getaleneenheid.js ondergebracht. 
+- Show Score model toegevoegd 
+- information model laat nu ook iets zien als je wel een plaatje, maar geen vraag hebt 
+  
+0.905  New Release (2001-06-07 14:28:44): voor het eerst op server  
+  
+- scroll-up button is onzichtbaar als scroll niet nodig is in popup scherm 
+- miffy Sort objects to Hotspot, Sort objects in Image en Sort objects to Hotspot aangepast. Ze werken nu met het nieuwe area (object) datatype in de generator 
+- keyboard handler uitgeschakeld (forms werken ook weer in ns) 
+  
+0.904 beta  New Release (2001-06-06 15:49:11): niet compatibel met 0.902  
+  
+- bij match model het blauwe vlak groot genoeg gemaakt (was 1 regel te groot) 
+- Q_BUTABS toegevoegd. Hiermee kun je de knoppen op je pagina absoluut positioneren 
+- dragevent aangepast (zindex automatisch eentje hoger bij elke drag) 
+- setHTML in nieuwe lib aangepast 
+  
+0.903beta  New Release (2001-06-06 12:51:33): beta versie. Maakt gebruik van nieuwe DynAPI. Memory leak is veel kleiner dan vorige versies. Moet dus beter zijn. Probleem is wel dat versie niet compatibel is met vorige versies. onLoad moet namelijk uit bodytag.  
+  
+- nieuwe lib (dynapi 2.53) geschikt gemaakt voor ns (resize herschreven, clip klopte niet). 
+- in variable modellen hoofdlettergevoeligheid van variabelen weer verbeterd. (was eerst goed en nu ook weer). 
+- Memory leak in internet explorer van 1.1mb (!!) terug gebracht naar 300 kb per reload. Is nog steeds teveel. 
+- dynapi 2.53 gedownload en lib hiervoor omgebouwd. Let op: de html-pagina's mogen nu niet het onLoad event in de body tag bevatten die hiervoor wel nodig was. 
+  
+0.902  New Release (2001-06-05 18:05:12):  
+  
+- simpele cookie registratie van score toegevoegd 
+- flash-popup die alleen gebruikt wordt voor geluid is stabieler (dankzij 100 ms delay). 
+- popups bij een lege foute feedback werken 
+  
+0.901  New Release (2001-06-05 16:23:32):  
+  
+- bij variable-modellen check op optie in optie gemaakt 
+- sort objects to hotspot laat feedback if correct zien 
+- delen door waarbij een getal kleiner dan 0.1 ontstaat kan nu in de variable-modellen 
+  
+0.90  New Release (2001-06-05 13:36:43): eerste release van lib en models  
+  
+- rechtermuisknop geeft versienummer   

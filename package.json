@@ -1,0 +1,20 @@
+{
+  "name": "nijntje-speelt-met-cijfers",
+  "productName": "Nijntje Speelt met Cijfers",
+  "version": "1.0.0",
+  "description": "Nijntje Speelt met Cijfers / Miffy Plays with Numbers (2003): the original pages and Flash films in a browser, on Windows, Linux and macOS.",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.mjs",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test tools/*.test.mjs"
+  },
+  "author": "NostalgiaRealm",
+  "homepage": "https://games.nostalgiarealm.com/nijntjecijfers/",
+  "devDependencies": {
+    "electron": "44.9.2",
+    "electron-builder": "26.15.3",
+    "esbuild": "0.28.2"
+  }
+}

@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>nijntje speelt met cijfers</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<META HTTP-EQUIV="imagetoolbar" CONTENT="no">
+</head>
+
+<script src="lib/dynapi.js"></script>
+<script src="lib/dutch.js"></script>
+<script src="lib/style.js"></script>
+<script src="items/miffy_reset.js"></script>
+
+<script src="lib/dynapi.js"></script>
+<script src="lib/dutch.js"></script>
+<script src="lib/style.js"></script>
+
+<script>
+Q_InitF+="miffy_link();"
+
+function miffy_link()
+{
+	Q_NijntjeNiveau=DynAPI.cookies.readCookie("Niveau")||'2';
+	if(Q_NijntjeNiveau>3)
+	{
+		Q_NijntjeNiveau=3;
+		DynAPI.cookies.saveCookie("Niveau", "3", 999);
+	}
+
+	//alert(Q_NijntjeNiveau);
+	
+	var link="p003080"+Q_NijntjeNiveau+".htm"
+	
+	self.location.href=link;
+}
+</script>
+
+<body background="images/background4.gif" leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" bgcolor="#FE4000">
+
+</body>
+</html>

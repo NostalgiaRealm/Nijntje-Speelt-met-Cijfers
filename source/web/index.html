@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#fe4000">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Nijntje Speelt met Cijfers / Miffy Plays with Numbers (2003)</title>
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="license" href="THIRD-PARTY-NOTICES.txt">
+<link rel="stylesheet" href="v/%V%/style.css">
+<script type="application/json" id="release">{"version":"%V%"}</script>
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <iframe id="screen" title="Nijntje Speelt met Cijfers" width="800" height="600" tabindex="-1" hidden></iframe>
+    <div id="chooser" role="group" aria-label="Kies een taal / Choose a language">
+      <button data-edition="nl" lang="nl"><img src="v/%V%/art/card-nl.webp" alt="" width="430" height="430"><span>nederlands</span></button>
+      <img id="host" src="v/%V%/art/miffy.webp" alt="" width="205" height="395">
+      <button data-edition="en" lang="en"><img src="v/%V%/art/card-en.webp" alt="" width="430" height="430"><span>english</span></button>
+    </div>
+    <div id="loading" role="status" hidden><p id="loading-text"></p><progress id="loading-bar" max="1" value="0"></progress></div>
+    <div id="touch" hidden></div>
+    <div id="vcursor" hidden></div>
+    <button id="b-skip" class="skip port" hidden data-t="skip"></button>
+    <div id="fps" class="port" hidden></div>
+    <div id="note" class="port" role="status" hidden></div>
+    <div id="net" role="status" hidden><span id="net-text"></span> <button id="net-retry" hidden data-t="retry"></button></div>
+    <div id="paused" class="overlay port" hidden><div class="card"><h2 data-t="paused"></h2><button id="resume" class="primary" data-t="resume"></button></div></div>
+  </div>
+  <div id="bar" class="port" role="toolbar">
+    <button id="b-mute" data-title="mute" aria-pressed="false">🔊</button>
+    <button id="b-full" data-title="full">⛶</button>
+    <button id="b-pause" data-title="pause">⏸</button>
+    <button id="b-settings" data-title="settings">⚙</button>
+  </div>
+  <div id="settings" class="panel port" role="dialog" aria-labelledby="s-head" hidden>
+    <h2 id="s-head" data-t="settings"></h2>
+    <label><span data-t="resolution"></span>
+      <select id="s-res"><option value="auto" data-t="resAuto"></option><option value="1">800 × 600</option><option value="2">1600 × 1200</option><option value="3">2400 × 1800</option></select>
+    </label>
+    <label><span data-t="volume"></span> <output id="o-vol"></output><input id="s-vol" type="range" min="0" max="100" step="5"></label>
+    <label class="check"><input id="s-touch" type="checkbox"> <span data-t="touch"></span></label>
+    <label class="check"><input id="s-skip" type="checkbox"> <span data-t="showSkip"></span></label>
+    <label class="check"><input id="s-fps" type="checkbox"> <span data-t="showFps"></span></label>
+    <label><span data-t="speed"></span> <output id="o-pad"></output><input id="s-pad" type="range" min="20" max="200" step="10"></label>
+    <div class="row"><button id="s-language" data-t="language"></button><button id="s-hide" data-t="hide"></button></div>
+    <p class="hint" data-t="hideHint"></p>
+    <details><summary data-t="controls"></summary><pre data-t="controlsText"></pre></details>
+    <details id="extras" hidden><summary data-t="extras"></summary><p class="hint" data-t="extrasHint"></p><div id="extras-list" class="row"></div></details>
+    <details><summary data-t="about"></summary><pre data-t="aboutText"></pre><p class="hint"><a href="THIRD-PARTY-NOTICES.txt" target="_blank" rel="noopener" data-t="licences"></a></p></details>
+    <div class="row"><button id="s-close" class="primary" data-t="close"></button></div>
+  </div>
+</div>
+<div id="paper"></div>
+<script type="module" src="v/%V%/main.js"></script>
+</body>
+</html>

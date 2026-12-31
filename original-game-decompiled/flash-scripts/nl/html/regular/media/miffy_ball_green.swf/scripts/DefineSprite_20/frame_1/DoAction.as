@@ -1,0 +1,4 @@
+tellTarget("nijntje")
+{
+   play();
+}

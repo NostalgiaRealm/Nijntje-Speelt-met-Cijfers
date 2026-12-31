@@ -1,0 +1,56 @@
+<html>
+<head>
+<title>nijntje speelt met cijfers</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<META HTTP-EQUIV="imagetoolbar" CONTENT="no">
+</head>
+
+<script src="lib/dynapi.js"></script>
+<script src="lib/dutch.js"></script>
+<script src="lib/style.js"></script>
+<script src="items/miffy_reset.js"></script>
+
+<script>
+function miffy_link(arg)
+{
+	Q_NijntjeNiveau=DynAPI.cookies.readCookie("Niveau")||'2';
+
+//	alert(Q_NijntjeNiveau);
+/*	
+	if(arg=='a')  var link="../regular/p003052"+arg+".htm"	// 1
+	if(arg=='b')  var link="../generated/p0030503"+Q_NijntjeNiveau+"i.htm";		// 3
+	if(arg=='c')  var link="../generated/p0030502"+Q_NijntjeNiveau+"i.htm";		// 2
+	if(arg=='d')  var link="../regular/p003052"+arg+".htm";	// 4
+*/
+
+	var link="../regular/p003052"+arg+".htm";
+
+	if(Q_NijntjeNiveau==3)
+	{
+		if(arg=='a')  self.location.href="../generated/p00305013i.htm";	//1
+		if(arg=='b')  self.location.href="../generated/p00305033i.htm";	//3
+		if(arg=='c')  self.location.href="../generated/p00305023i.htm";	//2
+		if(arg=='d')  self.location.href="../generated/p00305043i.htm";	//4
+	}
+	else self.location.href=link;
+}
+</script>
+
+<body leftmargin="0" topmargin="0" marginwidth="0" marginheight="0" bgcolor="#FE4000">
+<table width="550" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td height="60">&nbsp;</td>
+    <td height="60">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="70">&nbsp;</td>
+    <td width="480"><object classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=4,0,2,0" width="480" height="480">
+        <param name=movie value="media/p003050.swf">
+        <param name=quality value=high>
+        <embed src="media/p003050.swf" quality=high pluginspage="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash" type="application/x-shockwave-flash" width="480" height="480">
+        </embed> 
+      </object></td>
+  </tr>
+</table>
+</body>
+</html>

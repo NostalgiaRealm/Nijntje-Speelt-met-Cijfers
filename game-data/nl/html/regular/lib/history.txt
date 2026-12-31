@@ -1,0 +1,151 @@
+History - Lib & models  
+
+  
+  
+1.006  New Release (2001-07-12 10:43:18): Cinop  
+  
+- cookies in style.js ondergebracht 
+- cookie popup gemaakt 
+- cookiefunctie aangepast. Ondersteund nu ook TP 
+- sound indicate model kan opties rechts tonen 
+  
+1.005  New Release (2001-07-06 18:21:51): zebra  
+  
+- epos text standard model werkt nu met een textlist voor synoniemen 
+- nieuwe follow-up structuur in lib aangebracht 
+- alle modellen verandert voor nieuwe follow up structuur 
+- Q_ScoreCookieReset=true; reset de score 
+  
+1.004  New Release (2001-07-06 10:48:51):  
+  
+- doolhof model verbeterd 
+- vervolgvraag afhandeling werkt nu correct (FUF1 alleen na een gedefinieerd fout antwoord) 
+- indicate modellen letten nu op grootte van options 
+- je kunt filter uitvoeren op div 
+- zwart randje in match model word nu goed weergegeven. 
+  
+1.003  New Release (2001-07-04 15:07:04):  
+  
+- font als style tag wegschrijven. Werkt beter onder NS 
+- mousepointers in drag modellen aangepas 
+- dynapi aangepas. kan nu borders om divs aanbrengen 
+- rood en groenkleur thema afhankelijk gemaakt 
+- multiple select en multiple select sound model verbeterd. Groen verkleuren levert geen verspringen meer op en code is compacter 
+  
+1.002  New Release (2001-07-04 11:10:03): memoryleak 100 tot 200 kb per reload  
+  
+- borders van schermpjes worden alleen gemaakt als ze nodig zijn. Memoryleak kleiner en sneller 
+- resizen van buttondiv klopt 
+- scrollbar wordt pas gemaakt als hij nodig is. Hierdoor boel sneller (hoop ik) en minder grote memoryleak (hoop ik) 
+  
+1.001  New Release (2001-06-28 12:36:56):  
+  
+- ID checks niet meer hoofdletter gevoelig 
+- sorthorizontal achtergrond goed gezet (binnen thema) 
+- enter werkt! Als je enter drukt in een tekstveld krijg je evalutie 
+  
+1.000  New Release (2001-06-27 15:53:13): lib getal en ruimte  
+  
+- setHTML aangepast. Als het goed is krijg je nu geen #@#039; maar een ' 
+- nijntje speelt met cijfers color model verbeterd. 
+- bij variabele modellen wordt geen foutmelding meer gegeven als er geen min of max gedefinieerd is 
+- vraag met vervolgvraag wordt nu weergegeven na popup flash of function yes/no vraag als Q_NextS=true 
+  
+0.915  New Release (2001-06-25 17:12:49):  
+  
+- check.js gemaakt. Checkt of ID kloppen en of items nog geldig zijn 
+- in multiple choice variable model werkt verwijzig naar #function nu ook 
+- setFocus bij textform verbeterd. Veel fouten (Q.AA[1].textdiv.doc.form1_x has no properties.) zijn hiermee opgelost. 
+- multiple choice modellen kunnen arabisch (radiobutton rechts) 
+  
+0.914  New Release (2001-06-25 09:30:43):  
+  
+- nog wat dingen gedaan terwijl internet uit de lucht was 
+  
+0.913  New Release (2001-06-19 14:41:39):  
+  
+- afrondingsfout opgelost bij getallen met nul cijfers cignificant 
+- num_get_deci uit getaleneenheid.js in style.js opgenomen 
+- klikpositionering klopt na scrollen (mouse.js) 
+  
+0.912  New Release (2001-06-19 09:07:49):  
+  
+- nijntje speelt met cijfers Color model gemaakt 
+- nijntje speelt met cijfers Sort objects Puzzle model gemaakt 
+- resizen met dragbar en toolbar klopt nu 
+- omhoog scrollen weg 
+  
+0.911  New Release (2001-06-14 14:14:20):  
+  
+- scroll omhoog bij verzonken vraag na beantwoorden 
+- indicate select sound doet het alleen als je iets aanvinkt. 
+- scrollbar verdwijnt na lange vraag te sluiten 
+- iets met picture positionering verbeterd om compatibel te blijven met oude vragen. 
+  
+0.910  New Release (2001-06-13 15:04:30):  
+  
+- ALLE modellen aangepast. Je kunt de picture nu veel mooier positioneren. (dankzij lst) 
+- sort object to hotspot vernieuwd. Area heeft nu 'registration point'. Dit kan centre of top left zijn. 
+  
+0.909  New Release (2001-06-13 13:49:44):  
+  
+- sort objects to hotspot de hotspot aanduiding niet meer hoofdlettergevoelig 
+- themes toegevoegd. Supermakkelijk eigen opmaak maken 
+- Q_Bord=true of Q_Bord=false. Hiermee geef je aan of je een randje wil om je vragen 
+  
+0.908  New Release (2001-06-12 17:47:58):  
+  
+- positionering bij puzzle model verbeterd. 
+- puzzle model werkt nu goed (er was iets fout met het drag-end event waardoor het plaatje aan de cursor bleef plakken). 
+  
+0.907  New Release (2001-06-12 10:18:19):  
+  
+- show score indicate modellen gemaakt 
+- indicate modellen schrijven score weg in cookie 
+- bij indicate model mouse-event weggehaald na laatste vraag (je kunt dus alleen het schuifje bewegen als je antwoord mag geven). 
+- text multiple response geeft geen foutmelding meer bij lege veldjes 
+- bij multiple response modellen wordt bij een goede optie deze optie groen EN komt er een vinkje voor. 
+  
+0.906  New Release (2001-06-11 14:09:12):  
+  
+- geanimeerde vuilnisbak in show score model 
+- Q_Score aangemaakt. Hiermee geef je aan of de vragen meetellen voor de score. 
+- num_get_deci (functie) in getaleneenheid.js ondergebracht. 
+- Show Score model toegevoegd 
+- information model laat nu ook iets zien als je wel een plaatje, maar geen vraag hebt 
+  
+0.905  New Release (2001-06-07 14:28:44): voor het eerst op server  
+  
+- scroll-up button is onzichtbaar als scroll niet nodig is in popup scherm 
+- nijntje speelt met cijfers Sort objects to Hotspot, Sort objects in Image en Sort objects to Hotspot aangepast. Ze werken nu met het nieuwe area (object) datatype in de generator 
+- keyboard handler uitgeschakeld (forms werken ook weer in ns) 
+  
+0.904 beta  New Release (2001-06-06 15:49:11): niet compatibel met 0.902  
+  
+- bij match model het blauwe vlak groot genoeg gemaakt (was 1 regel te groot) 
+- Q_BUTABS toegevoegd. Hiermee kun je de knoppen op je pagina absoluut positioneren 
+- dragevent aangepast (zindex automatisch eentje hoger bij elke drag) 
+- setHTML in nieuwe lib aangepast 
+  
+0.903beta  New Release (2001-06-06 12:51:33): beta versie. Maakt gebruik van nieuwe DynAPI. Memory leak is veel kleiner dan vorige versies. Moet dus beter zijn. Probleem is wel dat versie niet compatibel is met vorige versies. onLoad moet namelijk uit bodytag.  
+  
+- nieuwe lib (dynapi 2.53) geschikt gemaakt voor ns (resize herschreven, clip klopte niet). 
+- in variable modellen hoofdlettergevoeligheid van variabelen weer verbeterd. (was eerst goed en nu ook weer). 
+- Memory leak in internet explorer van 1.1mb (!!) terug gebracht naar 300 kb per reload. Is nog steeds teveel. 
+- dynapi 2.53 gedownload en lib hiervoor omgebouwd. Let op: de html-pagina's mogen nu niet het onLoad event in de body tag bevatten die hiervoor wel nodig was. 
+  
+0.902  New Release (2001-06-05 18:05:12):  
+  
+- simpele cookie registratie van score toegevoegd 
+- flash-popup die alleen gebruikt wordt voor geluid is stabieler (dankzij 100 ms delay). 
+- popups bij een lege foute feedback werken 
+  
+0.901  New Release (2001-06-05 16:23:32):  
+  
+- bij variable-modellen check op optie in optie gemaakt 
+- sort objects to hotspot laat feedback if correct zien 
+- delen door waarbij een getal kleiner dan 0.1 ontstaat kan nu in de variable-modellen 
+  
+0.90  New Release (2001-06-05 13:36:43): eerste release van lib en models  
+  
+- rechtermuisknop geeft versienummer   

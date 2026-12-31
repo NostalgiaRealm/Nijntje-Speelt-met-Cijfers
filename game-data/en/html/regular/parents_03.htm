@@ -1,0 +1,66 @@
+<html>
+<head>
+<title>nijntje speelt met cijfers</title>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<META HTTP-EQUIV="imagetoolbar" CONTENT="no">
+</head>
+<script src="lib/dynapi.js"></script>
+<script src="lib/dutch.js"></script>
+<script src="lib/style.js"></script>
+<script src="items/miffy_reset.js"></script>
+<script>
+function play_miffy(niveau)
+{
+	DynAPI.cookies.saveCookie("Niveau", niveau+' ',999);
+	set_niveau_images()
+}
+
+function set_niveau_images()
+{
+	var niv=DynAPI.cookies.readCookie("Niveau")||2;
+	DynAPI.cookies.saveCookie("Niveau", niv+' ',999);
+
+	for(var tl=1; tl<4; tl++)
+	{
+		if(document.images)
+		{
+			if(tl==niv) document.images["score"+tl].src="images/score_forward.gif";
+			else document.images["score"+tl].src="images/score_blank.gif";
+		}
+		else
+		{
+			if(tl==niv) IQI_findObj("score"+tl).src="images/score_forward.gif";
+			else IQI_findObj("score"+tl).src="images/score_blank.gif";
+		}
+	}
+}
+
+Q_InitF+="set_niveau_images()";
+
+</script>
+<body bgcolor="#FE4000" leftmargin="18" topmargin="22" marginwidth="11" marginheight="11"  background="images/background_yellow_small.gif">
+<table width="210" border="0" cellspacing="0" cellpadding="0" align="left" vspace="22" hspace="16">
+  <tr align="left" valign="top"> 
+    <td> 
+      <div align="left"> 
+        <p><font face="Arial, Helvetica, sans-serif"><b><font size="2">Learning levels</font></b><font size="2"><br>
+          <img src="images/levels_icon.gif" width="45" height="45" vspace="5"><br>
+          Toddlers and pre-schoolers develop quickly. This CD-ROM has several levels of difficulty to enhance the challenge of the games.
+	    <br>At the end of each game of the sections <i>Four Games with Numbers</i> and <i>Counting in spring, summer, autumn or winter</i> your child can move a level up or down, depending on the score. Miffy will indicate the transition by riding on her bike: if she rides towards the sun on the right-hand side, the game is getting more difficult. However, when she rides towards the rain on the left-hand side, it will become easier again.
+          <br><br>
+          <a href="javascript:play_miffy(1);"><img src="images/score_blank.gif" border=0 name="score1" id="score1" align=middle width=16 height=16>easy</a><br>
+          <a href="javascript:play_miffy(2);"><img src="images/score_blank.gif" border=0 name="score2" id="score2" align=middle width=16 height=16>intermediate</a><br>
+          <a href="javascript:play_miffy(3);"><img src="images/score_blank.gif" border=0 name="score3" id="score3" align=middle width=16 height=16>advanced</a></font></font></p>
+      </div>
+    </td>
+  </tr>
+</table>
+
+<div style="position:absolute;top:432px;left:116px;z-index:4;">
+	<a href="parents_04.htm" target="_self">
+		<img src="images/right_icon.gif" width="15" height="18" hspace="7" border="0" vspace="10">
+	</a>
+</div>
+
+</body>
+</html>
